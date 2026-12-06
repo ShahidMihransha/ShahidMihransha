@@ -51,25 +51,28 @@
 
 <table width="100%">
 <tr>
-<td width="60%" valign="top">
+<td width="56%" valign="top">
 
-Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`). I build privacy-focused AI tools, embedded IoT hardware, and full-stack apps.
+Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`). I build privacy-focused AI applications, embedded IoT hardware, and full-stack software.
 
-- **AI & LegalTech:** I lead technical development on **TechVakkil** *(private org, 600+ commits, Jan 2026 - Present)*, an Indian LegalTech app built with **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, and **Sarvam AI**, backed by section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage legal data pipeline, and multi-wave security audits.
-- **Automotive & Embedded Systems:** Worked as a **Car Automation Intern & Team Lead** for a 6-person team at **Let Us Support India Pvt Ltd** *(Jun - Jul 2026)*, building live **Maruti Suzuki Fronx** OBD-II and GPS telemetry over a custom CRC-8 binary protocol, an **ESP32** servo actuation PoC with a hardware kill-switch, and listen-only **CAN (`MCP2515`/`TJA1050`)** tests, alongside bare-metal **STM32F103C8** firmware and **OpenCV/MediaPipe** vehicle safety.
+- **AI & LegalTech:** Lead technical development on **TechVakkil** *(private org, 600+ commits, Jan 2026 - Present)*, an Indian LegalTech platform built with **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, and **Sarvam AI**, backed by section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage legal data pipeline, and multi-wave security audits.
+- **Automotive & Embedded Internship:** Worked as **Car Automation Intern & Team Lead** (6-person team) at **Let Us Support India Pvt Ltd** *(Jun - Jul 2026)*, shipping live **Maruti Suzuki Fronx** OBD-II and GPS telemetry over a custom CRC-8 binary protocol, an **ESP32** servo actuation PoC with a hardware kill-switch, and listen-only **CAN (`MCP2515`/`TJA1050`)** tests.
+- **Hardware & Web Builds:** Outside internships, I built bare-metal **STM32F103C8** energy protection firmware, a gesture-controlled **4WD vehicle** with ultrasonic AEB and dynamic torque limiting, an **ESP32 smart circuit breaker**, and an offline-capable **ARCANE 2026** quiz platform.
 
 </td>
-<td width="40%" valign="top">
+<td width="44%" valign="top">
 
-**At a Glance**
-
-| | |
+| Profile | Details |
 |---|---|
 | 🎓 **Degree** | B.Tech CSE (IoT) · `8.17 CGPA` |
-| 📍 **Location** | Chennai, India (`2027`) |
-| 🤖 **Flagship AI** | **TechVakkil** *(Private Org)* |
+| 🏫 **College** | BSA Crescent Institute, Chennai |
+| 📜 **Class 12** | NIMS Sharjah, UAE (`CBSE · 80%`) |
+| 🤖 **Flagship AI** | **TechVakkil** *(Private · 600+ commits)* |
 | 🚘 **Internship** | **Let Us Support India** *(Team Lead)* |
-| 🔥 **Activity** | `1,191` Contributions · Peak `65/day` *(Dec 5, 2026)* |
+| 💻 **Languages** | `C` · `C++` · `Python` · `Dart` · `SQL` |
+| 🔧 **Platforms** | `STM32` · `ESP32` · `Raspberry Pi` · `Flutter` |
+| 🔥 **GitHub** | `1,191` Contributions · Peak `65/day` *(Dec 5)* |
+| 🗣️ **Spoken** | `English` · `Tamil` · `Hindi` |
 | 🎯 **Open To** | 2027 Internships & New-Grad Roles |
 
 </td>
@@ -321,17 +324,17 @@ flowchart LR
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Qwen3:8b-000000?style=flat-square" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Sarvam_AI-Indian_Language_AI-DC143C?style=flat-square" alt="Sarvam AI" />
-  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-B22222?style=flat-square" alt="LlamaIndex" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-FF4C4C?style=flat-square" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/HuggingFace-Embeddings_%26_Reranker-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace" />
-  <img src="https://img.shields.io/badge/STM32-Bare--Metal_C-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/ESP32-WiFi_%2F_ADC_%2F_CAN-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/OBD--II_%2F_CAN-Vehicle_Telematics-8B0000?style=flat-square" alt="OBD-II and CAN" />
-  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MediaPipe-Gesture_AI-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-Sheets_Automation-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Ollama-Qwen3:8b-8b0000?style=flat-square&labelColor=0d1117&logo=ollama&logoColor=ffffff" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Sarvam_AI-Indian_Language_AI-dc143c?style=flat-square&labelColor=0d1117" alt="Sarvam AI" />
+  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-b22222?style=flat-square&labelColor=0d1117" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-8b0000?style=flat-square&labelColor=0d1117" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/HuggingFace-Embeddings_%26_Reranker-b22222?style=flat-square&labelColor=0d1117&logo=huggingface&logoColor=FFD21E" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/STM32-Bare--Metal_C-8b0000?style=flat-square&labelColor=0d1117&logo=stmicroelectronics&logoColor=ffffff" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-WiFi_%2F_ADC_%2F_CAN-dc143c?style=flat-square&labelColor=0d1117&logo=espressif&logoColor=ffffff" alt="ESP32" />
+  <img src="https://img.shields.io/badge/OBD--II_%2F_CAN-Vehicle_Telematics-b22222?style=flat-square&labelColor=0d1117" alt="OBD-II and CAN" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-8b0000?style=flat-square&labelColor=0d1117&logo=opencv&logoColor=ffffff" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MediaPipe-Gesture_AI-b22222?style=flat-square&labelColor=0d1117&logo=google&logoColor=ffffff" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-Sheets_Automation-8b0000?style=flat-square&labelColor=0d1117&logo=googleappsscript&logoColor=ffffff" alt="Google Apps Script" />
 </p>
 
 ---
@@ -339,11 +342,11 @@ flowchart LR
 ## Certifications
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS_IoT_SiteWise-2026-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS IoT SiteWise" />
-  <img src="https://img.shields.io/badge/HackerRank_SQL_Advanced-Certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank SQL Advanced" />
-  <img src="https://img.shields.io/badge/IIT_Bombay_Python-95%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="IIT Bombay Python" />
-  <img src="https://img.shields.io/badge/IIT_Bombay_Advanced_C++-85%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="IIT Bombay Advanced C++" />
-  <img src="https://img.shields.io/badge/IIT_Bombay_Linux-Certified-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="IIT Bombay Linux" />
+  <img src="https://img.shields.io/badge/AWS_IoT_SiteWise-2026-dc143c?style=for-the-badge&labelColor=0d1117" alt="AWS IoT SiteWise" />
+  <img src="https://img.shields.io/badge/HackerRank_SQL_Advanced-Certified-b22222?style=for-the-badge&labelColor=0d1117&logo=hackerrank&logoColor=00EA64" alt="HackerRank SQL Advanced" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Python-95%25-8b0000?style=for-the-badge&labelColor=0d1117&logo=python&logoColor=FFD43B" alt="IIT Bombay Python" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Advanced_C++-85%25-b22222?style=for-the-badge&labelColor=0d1117&logo=cplusplus&logoColor=659AD2" alt="IIT Bombay Advanced C++" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Linux-Certified-8b0000?style=for-the-badge&labelColor=0d1117&logo=linux&logoColor=FCC624" alt="IIT Bombay Linux" />
 </p>
 
 ---
