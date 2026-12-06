@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-banner.svg" width="100%" alt="Shahid Mihransha — Privacy-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Shahid Mihransha | Privacy-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
 </p>
 
 <p align="center">
@@ -53,10 +53,10 @@
 <tr>
 <td width="60%" valign="top">
 
-Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`), building end-to-end systems where **privacy-first AI**, **real-world embedded hardware**, and **full-stack product engineering** meet.
+Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`). I build privacy-focused AI tools, embedded IoT hardware, and full-stack apps.
 
-- **Privacy-First AI Architecture:** Lead Technical Architect of **TechVakkil** *(private org, 600+ commits, Jan 2026 – Present)* — a privacy-first Indian LegalTech platform combining **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)** + **Sarvam AI**, section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage deterministic legal ETL pipeline, and multi-wave security audits.
-- **Automotive & Embedded Systems:** Served as **Car Automation Intern & Team Lead** (6-person team) at **Let Us Support India Pvt Ltd** *(Jun – Jul 2026)* — delivering live **Maruti Suzuki Fronx** OBD-II/GPS telemetry over a custom CRC-8 binary protocol, an **ESP32 servo actuation PoC with hardware kill-switch interlock**, and listen-only **CAN (`MCP2515`/`TJA1050`)** research, alongside bare-metal **STM32F103C8** firmware and **OpenCV/MediaPipe** safety robotics.
+- **AI & LegalTech:** I lead technical development on **TechVakkil** *(private org, 600+ commits, Jan 2026 - Present)*, an Indian LegalTech app built with **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, and **Sarvam AI**, backed by section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage legal data pipeline, and multi-wave security audits.
+- **Automotive & Embedded Systems:** Worked as a **Car Automation Intern & Team Lead** for a 6-person team at **Let Us Support India Pvt Ltd** *(Jun - Jul 2026)*, building live **Maruti Suzuki Fronx** OBD-II and GPS telemetry over a custom CRC-8 binary protocol, an **ESP32** servo actuation PoC with a hardware kill-switch, and listen-only **CAN (`MCP2515`/`TJA1050`)** tests, alongside bare-metal **STM32F103C8** firmware and **OpenCV/MediaPipe** vehicle safety.
 
 </td>
 <td width="40%" valign="top">
@@ -77,7 +77,7 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 </table>
 
 > [!TIP]
-> **What I optimize for:** end-to-end ownership — from register-level microcontroller C and CRC-8 binary protocols up to hybrid **Ollama + Sarvam AI** RAG pipelines, automated CI test suites, and cross-platform UIs.
+> I work across the full stack, from bare-metal microcontroller C and binary telemetry protocols up to Flutter apps, FastAPI services, and hybrid **Ollama + Sarvam AI** RAG pipelines.
 
 ---
 
@@ -89,7 +89,7 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 
 ### ⚖️ TechVakkil &nbsp; ![Private Org](https://img.shields.io/badge/Private_Org-Lead_Architect-8b0000?style=flat-square)
 
-Privacy-first LegalTech platform for Indian citizens and advocates — combining local **Ollama (`qwen3:8b`)** inference and **Sarvam AI** behind client + server PII scrubbing.
+Privacy-first LegalTech platform for Indian citizens and advocates, combining local **Ollama (`qwen3:8b`)** inference and **Sarvam AI** behind client and server PII scrubbing.
 
 **Stack:** `Flutter` · `FastAPI` · `Ollama` · `Sarvam AI` · `LlamaIndex` · `ChromaDB` · `Supabase`  
 **Scale:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · Multi-wave audit & CI test suite
@@ -104,7 +104,7 @@ Privacy-first LegalTech platform for Indian citizens and advocates — combining
 Real-vehicle telematics internship (6-person team) capturing live OBD-II engine metrics and GPS coordinates over a custom 32-byte CRC-8 binary protocol.
 
 **Stack:** `Raspberry Pi 4` · `Python` · `ELM327` · `NEO-6M GPS` · `CAN (MCP2515)` · `ESP32` · `FastAPI`  
-**Proof:** `285/285` packets at **100% CRC-8 integrity** (RPM `688–3,126`, GPS `6–7` sats) + servo kill-switch PoC
+**Proof:** `285/285` packets at **100% CRC-8 integrity** (RPM `688-3,126`, GPS `6-7` sats) + servo kill-switch PoC
 
 [📂 View Repository](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
 
@@ -115,7 +115,7 @@ Real-vehicle telematics internship (6-person team) capturing live OBD-II engine 
 
 ### 🎛️ Smart Energy Monitoring Controller &nbsp; ![Dual Subsystem](https://img.shields.io/badge/STM32_+_ESP32-Dual_Subsystem-b22222?style=flat-square)
 
-Dual-subsystem load monitoring & protection controller pairing an ESP32 + Firebase REST Web HMI with bare-metal register-level STM32F103C8T6 C firmware.
+Dual-subsystem load monitoring and protection controller pairing an ESP32 + Firebase REST Web HMI with bare-metal register-level STM32F103C8T6 C firmware.
 
 **Stack:** `Bare-Metal STM32 C` · `ESP32` · `Firebase RTDB` · `HTML/JS HMI` · `Wokwi`  
 **Proof:** Zero HAL/CMSIS STM32 build (`0` warnings) + sticky fault latching & remote controls
@@ -127,7 +127,7 @@ Dual-subsystem load monitoring & protection controller pairing an ESP32 + Fireba
 
 ### 🚗 IoT 4WD Smart Vehicle + BMS &nbsp; ![Robotics & CV](https://img.shields.io/badge/Robotics-OpenCV_+_ESP32-dc143c?style=flat-square)
 
-Webcam hand-gesture controlled 4WD skid-steer vehicle over WiFi UDP with edge Battery Management System and strict-priority autonomous safety overrides.
+Webcam hand-gesture controlled 4WD skid-steer vehicle over WiFi UDP with edge Battery Management System and priority-based safety overrides.
 
 **Stack:** `Python` · `OpenCV` · `MediaPipe` · `ESP32` · `C++` · `ACS712` · `HC-SR04`  
 **Safety:** `<15 cm` ultrasonic AEB · `>2.5 A` torque limiting (`200→100` PWM) · `1.5 s` failsafe
@@ -166,47 +166,47 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 
 <br>
 
-> **Interactive Deep-Dives** — Click any card below to expand architecture notes, protocols, and live project screenshots.
+> **Project Details:** Click any item below to expand architecture notes, protocols, and screenshots.
 
 <details>
-<summary><b>⚖️ Deep-Dive: TechVakkil — Hybrid RAG (Ollama + Sarvam AI), 6-Stage Legal ETL & Security Audits</b></summary>
+<summary><b>⚖️ TechVakkil: Hybrid RAG (Ollama + Sarvam AI), 6-Stage Legal ETL & Security Audits</b></summary>
 <br>
 
-- **Cross-Platform Product (`Flutter` / `Dart`):** Unified Web, Android, and iOS client with light/dark theme support, AI Legal Chat, 10-type Document Analyzer, Law Library, private Document Vault, Advocate Directory, and Supabase Realtime lawyer messaging.
+- **Cross-Platform App (`Flutter` / `Dart`):** Built for Web, Android, and iOS with light/dark theme support, AI Legal Chat, 10-type Document Analyzer, Law Library, private Document Vault, Advocate Directory, and Supabase Realtime lawyer messaging.
 - **Hybrid AI & Retrieval (`FastAPI` + `Ollama` + `Sarvam AI` + `LlamaIndex` + `ChromaDB`):** Combines local `qwen3:8b` inference and **Sarvam AI** with a 5-type query classifier, multi-turn context gathering, section-aware statute chunking, configurable dense/hybrid BM25 + RRF retrieval, `BAAI/bge-small-en-v1.5` embeddings, cross-encoder reranking (`ms-marco-MiniLM-L-6-v2`), and automated statutory citation validation.
-- **Knowledge Base (`Law_data`):** Covers 9 central Indian Acts (*BNS 2023, BNSS 2023, BSA 2023, Consumer Protection 2019, Indian Contract 1872, Motor Vehicles 1988, RERA 2016, RTI 2005, Transfer of Property 1882*) + Government Procedures Guide via a deterministic 6-stage ETL pipeline (`extract → strip → structure → resolve → assemble → verify`).
-- **Privacy, Audit & CI/CD:** Dual-side PII scrubbing (strips Aadhaar, PAN, phone, and email before AI processing), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 ethical compliance, multi-wave security audits, offline retrieval evaluation harness, and automated GitHub Actions CI (`flutter analyze`/`test` + `pytest` suites, catching pre-launch defects including an irreversible Android package-naming issue).
+- **Knowledge Base (`Law_data`):** Covers 9 central Indian Acts (*BNS 2023, BNSS 2023, BSA 2023, Consumer Protection 2019, Indian Contract 1872, Motor Vehicles 1988, RERA 2016, RTI 2005, Transfer of Property 1882*) + Government Procedures Guide via a 6-stage ETL pipeline (`extract → strip → structure → resolve → assemble → verify`).
+- **Privacy, Audit & CI/CD:** Dual-side PII scrubbing (strips Aadhaar, PAN, phone, and email before AI processing), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 compliance, multi-wave security audits, offline retrieval evaluation harness, and GitHub Actions CI (`flutter analyze`/`test` + `pytest` suites, which caught pre-launch bugs including an irreversible Android package-naming defect).
 
 </details>
 
 <details>
-<summary><b>🚘 Deep-Dive: Car Automation — Let Us Support India Pvt Ltd (Team Lead, 6-Person Team)</b></summary>
+<summary><b>🚘 Car Automation: Let Us Support India Pvt Ltd (Team Lead, 6-Person Team)</b></summary>
 <br>
 
 - **Repository:** [`IoT-Internship-CarAutomation-LUS/Car-Automation`](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
 - **Leadership Scope:** Directed firmware, hardware integration, Maruti Suzuki Fronx road validation, `v2.0.0` binary message schema governance, and Git branch-protection/PR workflow across a 6-person team.
-- **Telemetry Pipeline:** Raspberry Pi 4 polls live engine data via Bluetooth **ELM327** and coordinates via serial **NEO-6M GPS**, packs samples into a **32-byte binary frame with CRC-8 integrity** (`285/285` packets validated at **100% integrity**, confirming **RPM 688–3,126** and **GPS lock across 6–7 satellites**), logs CSV locally, and streams decoded JSON to **FastAPI + SQLite**.
-- **Actuation & CAN Research:** Diagnosed a flawed read/write assumption in the vehicle's OBD-II architecture, engineered an **ESP32-controlled servo actuation proof-of-concept with a hardware kill-switch interlock**, and investigated **CAN bus (`MCP2515` / `TJA1050`)** body-control signals using listen-only safety protocols.
+- **Telemetry Pipeline:** Raspberry Pi 4 polls live engine data via Bluetooth **ELM327** and coordinates via serial **NEO-6M GPS**, packs samples into a **32-byte binary frame with CRC-8 integrity** (`285/285` packets validated at **100% integrity**, confirming **RPM 688-3,126** and **GPS lock across 6-7 satellites**), logs CSV locally, and streams decoded JSON to **FastAPI + SQLite**.
+- **Actuation & CAN Research:** Diagnosed a flawed read/write assumption in the vehicle's OBD-II architecture, built an **ESP32-controlled servo actuation PoC with a hardware kill-switch interlock**, and investigated **CAN bus (`MCP2515` / `TJA1050`)** body-control signals using listen-only safety protocols.
 
 </details>
 
 <details>
-<summary><b>🎛️ Deep-Dive: Smart Energy Monitoring Controller — Bare-Metal STM32 + Web HMI (🖼️ Screenshots)</b></summary>
+<summary><b>🎛️ Smart Energy Monitoring Controller: Bare-Metal STM32 + Web HMI (🖼️ Screenshots)</b></summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/Smart-Energy-Monitoring-Controller`](https://github.com/ShahidMihransha/Smart-Energy-Monitoring-Controller) · [Wokwi Simulation](https://wokwi.com/projects/467253221352231937) · [Video Demo](https://youtu.be/OPhGDCqmpZg)
-- **Subsystem 1 — Cloud (`ESP32` + `Firebase` + `Web HMI`):** Reads voltage, current, frequency, and trip inputs; computes power and accumulated Wh; syncs `/energy` and `/commands` over REST (`WiFiClientSecure` + `HTTPClient`, zero third-party Firebase dependencies) with a live browser HMI supporting `AUTO`/`MANUAL` control and remote resets.
-- **Subsystem 2 — Standalone (`STM32F103C8T6`):** Bare-metal register-level C firmware (`stm32/main.c`) with an inline peripheral map (zero HAL/CMSIS, depends only on `<stdint.h>`) enforcing autonomous ADC sampling, energy accumulation, and sticky fault latching (`V < 180 V`, `V > 260 V`, `I > 25 A`, manual trip).
+- **Subsystem 1 (Cloud: `ESP32` + `Firebase` + `Web HMI`):** Reads voltage, current, frequency, and trip inputs; computes power and accumulated Wh; syncs `/energy` and `/commands` over REST (`WiFiClientSecure` + `HTTPClient`, zero third-party Firebase libraries) with a live browser HMI supporting `AUTO`/`MANUAL` control and remote resets.
+- **Subsystem 2 (Standalone: `STM32F103C8T6`):** Bare-metal register-level C firmware (`stm32/main.c`) with an inline peripheral map (no HAL/CMSIS, depends only on `<stdint.h>`) handling ADC sampling, energy accumulation, and sticky fault latching (`V < 180 V`, `V > 260 V`, `I > 25 A`, manual trip).
 
 <table width="100%">
 <tr>
 <td width="50%" align="center">
   <img src="https://raw.githubusercontent.com/ShahidMihransha/Smart-Energy-Monitoring-Controller/main/screenshots/command-control.png" alt="Live Web HMI Dashboard" />
-  <br><sub><b>Live Web HMI Dashboard</b> — Real-time telemetry & remote mode/relay controls</sub>
+  <br><sub><b>Live Web HMI Dashboard:</b> Real-time telemetry & remote mode/relay controls</sub>
 </td>
 <td width="50%" align="center">
   <img src="https://raw.githubusercontent.com/ShahidMihransha/Smart-Energy-Monitoring-Controller/main/screenshots/stm32-compile.png" alt="STM32CubeIDE Bare-Metal Build" />
-  <br><sub><b>Bare-Metal STM32F103C8 Firmware</b> — Zero-HAL register-level C build (0 errors, 0 warnings)</sub>
+  <br><sub><b>Bare-Metal STM32F103C8 Firmware:</b> Register-level C build (0 errors, 0 warnings)</sub>
 </td>
 </tr>
 </table>
@@ -214,12 +214,12 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>🚗 Deep-Dive: IoT 4WD Smart Vehicle — Gesture UDP Link & 3-Tier Autonomous Safety</b></summary>
+<summary><b>🚗 IoT 4WD Smart Vehicle: Gesture UDP Link & 3-Tier Autonomous Safety</b></summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS`](https://github.com/ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS)
-- **Vision-to-Actuation Link:** Host Python script uses **OpenCV + MediaPipe Hands** (21 3D landmarks) to classify 6 hand gestures (`FORWARD`, `FORWARD_SLOW`, `BACKWARD`, `LEFT`, `RIGHT`, `STOP`) and transmits state changes over **WiFi UDP (port 4210)** to an **ESP32 VCU** driving 4 motors via an **L298N** H-bridge with live 16×2 I²C LCD status output.
-- **Strict-Priority Firmware Safety Loop:**
+- **Vision-to-Actuation Link:** Host Python script uses **OpenCV + MediaPipe Hands** (21 3D landmarks) to classify 6 hand gestures (`FORWARD`, `FORWARD_SLOW`, `BACKWARD`, `LEFT`, `RIGHT`, `STOP`) and sends state changes over **WiFi UDP (port 4210)** to an **ESP32 VCU** driving 4 motors via an **L298N** H-bridge with live 16×2 I²C LCD status output.
+- **Safety Loop (Priority Order):**
   1. **Automatic Emergency Braking (AEB):** `HC-SR04` ultrasonic check (`<15 cm`) halts all motors unconditionally at the top of the loop.
   2. **Dynamic Torque Limiting:** `ACS712` current sensing (`>2.5 A`) throttles PWM (`200 → 100`) to prevent brownouts and driver overcurrent.
   3. **Network Failsafe:** `1500 ms` UDP heartbeat watchdog cuts motor power automatically if WiFi drops.
@@ -227,17 +227,17 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>⚡ Deep-Dive: Smart Energy Management System — ESP32 Smart Circuit Breaker</b></summary>
+<summary><b>⚡ Smart Energy Management System: ESP32 Smart Circuit Breaker</b></summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/Smart_Energy_Management_System`](https://github.com/ShahidMihransha/Smart_Energy_Management_System)
 - **Measurement & Calibration:** Samples `ACS712` (5A Hall-effect current) and `ZMPT101B` (voltage via calibrated resistor divider) on the ESP32 12-bit ADC every `300 ms`, calculating apparent power (`V × I`) and updating a 16×2 I²C LCD.
-- **Protection & Wiring Guard:** Automatically trips the load relay on overcurrent (`>1.0 A` configurable threshold), flags disconnected/bad voltage sensor wiring after `5` consecutive zero ADC reads (`V:---`), and locks out manual reset until live current sampling confirms safe load levels.
+- **Protection & Wiring Guard:** Automatically trips the load relay on overcurrent (`>1.0 A` configurable threshold), flags disconnected/bad voltage sensor wiring after `5` consecutive zero ADC reads (`V:---`), and blocks manual reset until live current sampling confirms the load is safe.
 
 </details>
 
 <details>
-<summary><b>🧩 Deep-Dive: ARCANE 2026 Binary Battle — Offline-First Quiz Grid & Sheets Sync</b></summary>
+<summary><b>🧩 ARCANE 2026 Binary Battle: Offline-First Quiz Grid & Sheets Sync</b></summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/binary-battle-round2`](https://github.com/ShahidMihransha/binary-battle-round2)
@@ -250,9 +250,9 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 
 ## Interactive Architectures
 
-> *Use GitHub's built-in diagram toolbar (top-right on hover) to **zoom, pan, and inspect** both system pipelines.*
+> *Hover over either diagram and use GitHub's toolbar (top-right) to zoom, pan, or reset the view.*
 
-**1. TechVakkil — Privacy-First Hybrid Legal RAG Pipeline (Ollama + Sarvam AI)**
+**1. TechVakkil: Privacy-First Hybrid Legal RAG Pipeline (Ollama + Sarvam AI)**
 
 ```mermaid
 flowchart TD
@@ -274,12 +274,12 @@ flowchart TD
     class LLM,RR accent
 ```
 
-**2. Car Automation (LUS) — Real-Vehicle OBD-II, GPS & Binary Telemetry Pipeline**
+**2. Car Automation (LUS): Real-Vehicle OBD-II, GPS & Binary Telemetry Pipeline**
 
 ```mermaid
 flowchart LR
     OBD["Maruti Fronx OBD-II<br/>(ELM327 Bluetooth)"] --> PI["Raspberry Pi 4<br/>Acquisition Node"]
-    GPS["NEO-6M GPS<br/>(6–7 Sats Serial)"] --> PI
+    GPS["NEO-6M GPS<br/>(6-7 Sats Serial)"] --> PI
     CAN["CAN Sniffer<br/>(MCP2515 / TJA1050)"] -.->|"Listen-Only"| PI
     PI -->|"32-Byte Frame + CRC-8<br/>(285/285 · 100% Pass)"| BE["FastAPI + SQLite<br/>Decoder & Streamer"]
     PI -->|"Backup"| CSV["Session CSV Logger"]
@@ -293,31 +293,31 @@ flowchart LR
 
 ## Tech Stack
 
-| Pillar | Shipped Capabilities & Proof |
+| Area | Experience & Proof |
 |---|---|
-| **Hybrid AI & RAG Systems** | Hybrid inference via **Ollama (`qwen3:8b`)** & **Sarvam AI**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline evaluation harnesses |
-| **Privacy & Security Engineering** | Dual-side PII scrubbing before AI processing (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, multi-wave security audits, Bar Council Rule 36 ethical guardrails |
-| **Embedded & Automotive Firmware** | Bare-metal register-level **STM32F103C8** C (zero HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware & servo kill-switch PoC, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + **NEO-6M GPS**, **CAN bus (`MCP2515`/`TJA1050`)**, CRC-8 binary framing, hardware-interrupt AEB & dynamic torque limiting |
-| **Full-Stack & Data Pipelines** | **Flutter** (Web/Android/iOS), **FastAPI** + Pydantic V2, **Supabase** (Auth/Postgres/Storage/Realtime), **Firebase RTDB**, **Google Apps Script**, deterministic 6-stage ETL pipelines, **GitHub Actions CI/CD** & `pytest` |
+| **Hybrid AI & RAG** | Hybrid inference via **Ollama (`qwen3:8b`)** and **Sarvam AI**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline evaluation |
+| **Privacy & Security** | Dual-side PII scrubbing before AI calls (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, multi-wave security audits, Bar Council Rule 36 guardrails |
+| **Embedded & Automotive** | Bare-metal register-level **STM32F103C8** C (no HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware & servo kill-switch PoC, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + **NEO-6M GPS**, **CAN bus (`MCP2515`/`TJA1050`)**, CRC-8 binary framing, hardware-interrupt AEB & torque limiting |
+| **Full-Stack & Pipelines** | **Flutter** (Web/Android/iOS), **FastAPI** + Pydantic V2, **Supabase** (Auth/Postgres/Storage/Realtime), **Firebase RTDB**, **Google Apps Script**, 6-stage ETL pipelines, **GitHub Actions CI/CD** & `pytest` |
 
 <br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,js,html,css,java&theme=dark" alt="Languages" />
 </p>
-<p align="center"><sub><b>Languages</b> — Python · Dart · C++ · C · JavaScript · HTML5 · CSS3 · Java</sub></p>
+<p align="center"><sub><b>Languages:</b> Python · Dart · C++ · C · JavaScript · HTML5 · CSS3 · Java</sub></p>
 <br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,fastapi,supabase,firebase,postgres,sqlite&theme=dark" alt="Frameworks and Databases" />
 </p>
-<p align="center"><sub><b>Frameworks & Data</b> — Flutter · FastAPI · Supabase · Firebase · PostgreSQL · SQLite</sub></p>
+<p align="center"><sub><b>Frameworks & Data:</b> Flutter · FastAPI · Supabase · Firebase · PostgreSQL · SQLite</sub></p>
 <br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,git,github,githubactions,vscode&theme=dark" alt="Hardware and DevOps" />
 </p>
-<p align="center"><sub><b>Hardware, OS & DevOps</b> — Arduino/ESP32 · Raspberry Pi · Linux · Git · GitHub · GitHub Actions · VS Code</sub></p>
+<p align="center"><sub><b>Hardware, OS & DevOps:</b> Arduino/ESP32 · Raspberry Pi · Linux · Git · GitHub · GitHub Actions · VS Code</sub></p>
 <br>
 
 <p align="center">
@@ -389,8 +389,8 @@ flowchart LR
 
 ```yaml
 Building:
-  - TechVakkil Phase 4–5 (Hindi/Tamil multilingual support, Sarvam AI integration, guided drafting, case-law RAG)
-  - Deterministic legal document ETL & offline retrieval evaluation pipelines
+  - TechVakkil Phase 4-5 (Hindi/Tamil multilingual support, Sarvam AI integration, guided drafting, case-law RAG)
+  - Legal document ETL & offline retrieval evaluation pipelines
 
 Exploring:
   - Hybrid sparse + dense retrieval optimization & Ollama / Sarvam AI orchestration
