@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,25:4d0000,50:8b0000,75:b22222,100:dc143c&height=230&section=header&text=Shahid%20Mihransha&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=Local-First%20AI%20Engineer%20%E2%80%A2%20Embedded%20%26%20IoT%20Systems%20%E2%80%A2%20Full-Stack%20Architect&descAlignY=56&descSize=15&descColor=ffcccc" alt="Shahid Mihransha Header Banner" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Shahid Mihransha — Local-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=760&height=65&lines=Building+privacy-first+AI+systems+that+run+100%25+locally;STM32+%E2%80%A2+ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+CAN+%2F+OBD-II+%E2%80%A2+Autonomous+Safety;Flutter+%E2%80%A2+FastAPI+%E2%80%A2+LlamaIndex+%E2%80%A2+Cross-Encoder+RAG+%E2%80%A2+Supabase" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=55&lines=Building+privacy-first+AI+systems+that+run+100%25+locally;STM32+%E2%80%A2+ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+CAN+%2F+OBD-II+%E2%80%A2+Autonomous+Safety;Flutter+%E2%80%A2+FastAPI+%E2%80%A2+LlamaIndex+%E2%80%A2+Cross-Encoder+RAG+%E2%80%A2+Supabase" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.05-dc143c?style=for-the-badge&labelColor=1a0000" alt="B.Tech CSE IoT CGPA 8.05" />
+  <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.17-dc143c?style=for-the-badge&labelColor=1a0000" alt="B.Tech CSE IoT CGPA 8.17" />
   <img src="https://img.shields.io/badge/BSA_Crescent_Institute-Chennai-b22222?style=for-the-badge&labelColor=1a0000" alt="BSA Crescent Institute Chennai" />
   <img src="https://img.shields.io/badge/Class_of-2027-8b0000?style=for-the-badge&labelColor=1a0000" alt="Class of 2027" />
 </p>
@@ -44,7 +44,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0000,50:dc143c,100:1a0000&height=3" alt="Divider" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## About
@@ -55,8 +55,8 @@
 
 Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`), building end-to-end systems where **local-first AI**, **real-world embedded hardware**, and **full-stack product engineering** meet.
 
-- **Privacy-First AI Architecture:** Lead Technical Architect of **TechVakkil** *(private org, 600+ commits)* — a zero-cloud Indian LegalTech platform combining **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, and a 6-stage deterministic legal ETL pipeline.
-- **Automotive & Embedded Systems:** Served as **Team Lead** on the **Car Automation (LUS)** real-vehicle telematics internship (proven on a Maruti Suzuki Fronx via **Raspberry Pi 4 + ELM327 + NEO-6M GPS + CAN sniffing**), alongside bare-metal **STM32F103C8** register-level firmware, **ESP32** energy protection controllers, and **OpenCV/MediaPipe** safety robotics.
+- **Privacy-First AI Architecture:** Lead Technical Architect of **TechVakkil** *(private org, 600+ commits, Jan 2026 – Present)* — a zero-cloud Indian LegalTech platform combining **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage deterministic legal ETL pipeline, and multi-wave security audits.
+- **Automotive & Embedded Systems:** Served as **Car Automation Intern & Team Lead** (6-person team) at **Let Us Support India Pvt Ltd** *(Jun – Jul 2026)* — delivering live **Maruti Suzuki Fronx** OBD-II/GPS telemetry over a custom CRC-8 binary protocol, an **ESP32 servo actuation PoC with hardware kill-switch interlock**, and listen-only **CAN (`MCP2515`/`TJA1050`)** research, alongside bare-metal **STM32F103C8** firmware and **OpenCV/MediaPipe** safety robotics.
 
 </td>
 <td width="38%" valign="top">
@@ -65,10 +65,10 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 
 | | |
 |---|---|
-| 🎓 **Degree** | B.Tech CSE (IoT) · `8.05 CGPA` |
+| 🎓 **Degree** | B.Tech CSE (IoT) · `8.17 CGPA` |
 | 📍 **Location** | Chennai, India (`2027`) |
 | 🤖 **Flagship AI** | **TechVakkil** *(Private Org)* |
-| 🚘 **Flagship IoT** | **Car-Automation** *(Team Lead)* |
+| 🚘 **Internship** | **Let Us Support India** *(Team Lead)* |
 | 🔥 **Activity** | `1,185+` GitHub Contributions |
 | 🎯 **Open To** | 2027 Internships & New-Grad Roles |
 
@@ -77,7 +77,7 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 </table>
 
 > [!TIP]
-> **What I optimize for:** end-to-end ownership — from register-level microcontroller C and CRC-8 binary protocols up to quantized local RAG pipelines, CI test suites, and cross-platform UIs.
+> **What I optimize for:** end-to-end ownership — from register-level microcontroller C and CRC-8 binary protocols up to quantized local RAG pipelines, automated CI test suites, and cross-platform UIs.
 
 ---
 
@@ -92,19 +92,19 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 Zero-cloud LegalTech platform for Indian citizens and advocates — all LLM inference runs locally via Ollama (`qwen3:8b`) with zero user data leaving the network.
 
 **Stack:** `Flutter` · `FastAPI` · `Ollama` · `LlamaIndex` · `ChromaDB` · `Supabase`  
-**Scale:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · 15 CI `pytest` suites
+**Scale:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · Multi-wave audit & CI test suite
 
 🔒 *Private Organization Repository (600+ commits)*
 
 </td>
 <td width="50%" valign="top">
 
-### 🚘 Car Automation (LUS) &nbsp; ![Team Lead](https://img.shields.io/badge/Internship-Team_Lead-dc143c?style=flat-square)
+### 🚘 Car Automation (LUS) &nbsp; ![Team Lead](https://img.shields.io/badge/Let_Us_Support-Team_Lead-dc143c?style=flat-square)
 
-Real-vehicle telematics system capturing live OBD-II engine metrics and GPS coordinates over a custom 32-byte CRC-8 binary protocol into a live dashboard.
+Real-vehicle telematics internship (6-person team) capturing live OBD-II engine metrics and GPS coordinates over a custom 32-byte CRC-8 binary protocol.
 
-**Stack:** `Raspberry Pi 4` · `Python` · `ELM327` · `NEO-6M GPS` · `CAN Bus` · `ESP32` · `FastAPI`  
-**Proof:** `285/285` road packets captured at **100% CRC-8 pass rate** on a Maruti Suzuki Fronx
+**Stack:** `Raspberry Pi 4` · `Python` · `ELM327` · `NEO-6M GPS` · `CAN (MCP2515)` · `ESP32` · `FastAPI`  
+**Proof:** `285/285` packets at **100% CRC-8 integrity** (RPM `688–3,126`, GPS `6–7` sats) + servo kill-switch PoC
 
 [📂 View Repository](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
 
@@ -113,7 +113,7 @@ Real-vehicle telematics system capturing live OBD-II engine metrics and GPS coor
 <tr>
 <td width="50%" valign="top">
 
-### 🎛️ Smart Energy Monitoring Controller &nbsp; ![Dual Subsystem](https://img.shields.io/badge/STM32_+_ESP32-OliveIoT-b22222?style=flat-square)
+### 🎛️ Smart Energy Monitoring Controller &nbsp; ![Dual Subsystem](https://img.shields.io/badge/STM32_+_ESP32-Dual_Subsystem-b22222?style=flat-square)
 
 Dual-subsystem load monitoring & protection controller pairing an ESP32 + Firebase REST Web HMI with bare-metal register-level STM32F103C8T6 C firmware.
 
@@ -169,24 +169,24 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 > **Interactive Deep-Dives** — Click any card below to expand architecture notes, protocols, and live project screenshots.
 
 <details>
-<summary><b>⚖️ Deep-Dive: TechVakkil — Local RAG, 6-Stage Legal ETL & Privacy Guardrails</b></summary>
+<summary><b>⚖️ Deep-Dive: TechVakkil — Local RAG, 6-Stage Legal ETL & Security Audits</b></summary>
 <br>
 
 - **Cross-Platform Product (`Flutter` / `Dart`):** Unified Web, Android, and iOS client with light/dark theme support, AI Legal Chat, 10-type Document Analyzer, Law Library, private Document Vault, Advocate Directory, and Supabase Realtime lawyer messaging.
 - **Local Inference & Retrieval (`FastAPI` + `Ollama` + `LlamaIndex` + `ChromaDB`):** Uses local `qwen3:8b`, a 5-type query classifier, multi-turn context gathering, section-aware statute chunking, configurable dense/hybrid BM25 + RRF retrieval, `BAAI/bge-small-en-v1.5` embeddings, cross-encoder reranking (`ms-marco-MiniLM-L-6-v2`), and automated statutory citation validation.
 - **Knowledge Base (`Law_data`):** Covers 9 central Indian Acts (*BNS 2023, BNSS 2023, BSA 2023, Consumer Protection 2019, Indian Contract 1872, Motor Vehicles 1988, RERA 2016, RTI 2005, Transfer of Property 1882*) + Government Procedures Guide via a deterministic 6-stage ETL pipeline (`extract → strip → structure → resolve → assemble → verify`).
-- **Privacy & Verification:** Dual-side PII scrubbing (Aadhaar, PAN, phone, email), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 ethical compliance, offline retrieval evaluation harness, and GitHub Actions CI (`flutter analyze`/`test` + 15 backend `pytest` suites).
+- **Privacy, Audit & CI/CD:** Dual-side PII scrubbing (Aadhaar, PAN, phone, email), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 ethical compliance, multi-wave security audits, offline retrieval evaluation harness, and automated GitHub Actions CI (`flutter analyze`/`test` + `pytest` suites, catching pre-launch defects including an irreversible Android package-naming issue).
 
 </details>
 
 <details>
-<summary><b>🚘 Deep-Dive: Car Automation (LUS) — Real-Vehicle OBD-II, GPS & CAN Telematics</b></summary>
+<summary><b>🚘 Deep-Dive: Car Automation — Let Us Support India Pvt Ltd (Team Lead, 6-Person Team)</b></summary>
 <br>
 
 - **Repository:** [`IoT-Internship-CarAutomation-LUS/Car-Automation`](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
-- **Leadership Scope:** Directed architecture, hardware bring-up, Maruti Suzuki Fronx road validation, listen-only CAN bus sniffing (brake/clutch/AC exploration), `v2.0.0` message schema governance, and PR review workflow.
-- **Telemetry Pipeline:** Raspberry Pi 4 polls engine PIDs via Bluetooth **ELM327** and coordinates via serial **NEO-6M GPS**, packs samples into a compact **32-byte binary frame with CRC-8 verification** (`285/285` packets verified in road testing), logs CSV locally, and streams decoded JSON to a **FastAPI + SQLite** backend and telemetry web dashboard.
-- **Actuation Scoping:** Evaluated OBD/CAN throttle spoofing (ruled out due to ECU rejection) and authored the hardware feasibility and costing spec for physical servo accelerator actuation, alongside early ESP32 GPS/CAN loopback bring-up.
+- **Leadership Scope:** Directed firmware, hardware integration, Maruti Suzuki Fronx road validation, `v2.0.0` binary message schema governance, and Git branch-protection/PR workflow across a 6-person team.
+- **Telemetry Pipeline:** Raspberry Pi 4 polls live engine data via Bluetooth **ELM327** and coordinates via serial **NEO-6M GPS**, packs samples into a **32-byte binary frame with CRC-8 integrity** (`285/285` packets validated at **100% integrity**, confirming **RPM 688–3,126** and **GPS lock across 6–7 satellites**), logs CSV locally, and streams decoded JSON to **FastAPI + SQLite**.
+- **Actuation & CAN Research:** Diagnosed a flawed read/write assumption in the vehicle's OBD-II architecture, engineered an **ESP32-controlled servo actuation proof-of-concept with a hardware kill-switch interlock**, and investigated **CAN bus (`MCP2515` / `TJA1050`)** body-control signals using listen-only safety protocols.
 
 </details>
 
@@ -255,14 +255,20 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 **1. TechVakkil — Zero-Cloud Privacy-First Legal RAG Pipeline**
 
 ```mermaid
-flowchart LR
-    U["Flutter Client<br/>(Web · Android · iOS)"] -->|"HTTPS + Client PII Scrub"| API["FastAPI Backend<br/>(Pydantic V2 + Server PII Scrub)"]
-    API -->|"5-Type Classifier + Context"| RAG["LlamaIndex RAG Engine"]
-    RAG -->|"Dense / Hybrid BM25 + RRF"| VDB["ChromaDB<br/>(BGE-small-en-v1.5 · 9 Acts)"]
-    VDB -->|"Top-30 Candidates"| RR["Cross-Encoder Reranker<br/>(ms-marco-MiniLM-L-6-v2)"]
-    RR -->|"Top-K Validated Sections"| LLM["Local Ollama<br/>(qwen3:8b · Zero Cloud)"]
-    LLM -->|"Citation Check + Disclaimer"| API
-    U <-->|"Auth · RLS Vault · Realtime Chat"| SB["Supabase<br/>(PostgreSQL + Storage + Realtime)"]
+flowchart TD
+    U["Flutter Client (Web · Android · iOS)<br/>On-Device ML Kit OCR + Client PII Scrub"]
+    SB["Supabase<br/>Auth · RLS Vault · Realtime Chat"]
+    API["FastAPI + Pydantic V2<br/>Server PII Scrub + 5-Type Classifier"]
+    RAG["LlamaIndex + ChromaDB<br/>Hybrid BM25+RRF · BGE-small · 9 Acts"]
+    RR["Cross-Encoder Reranker<br/>ms-marco-MiniLM-L-6-v2"]
+    LLM["Local Ollama (qwen3:8b)<br/>Citation Validator · Zero Cloud"]
+
+    U <-->|"Realtime + Storage"| SB
+    U -->|"HTTPS Query / Doc"| API
+    API --> RAG
+    RAG -->|"Top-30 Candidates"| RR
+    RR -->|"Top-K Validated"| LLM
+    LLM -->|"Grounded Response + Disclaimer"| U
 
     classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
     class LLM,RR accent
@@ -273,11 +279,11 @@ flowchart LR
 ```mermaid
 flowchart LR
     OBD["Maruti Fronx OBD-II<br/>(ELM327 Bluetooth)"] --> PI["Raspberry Pi 4<br/>Acquisition Node"]
-    GPS["NEO-6M GPS<br/>(Serial NMEA)"] --> PI
-    CAN["Listen-Only CAN Sniffer<br/>(Brake / Clutch / AC)"] -.->|"In Progress"| PI
-    PI -->|"32-Byte Binary Frame<br/>+ CRC-8 (285/285 Pass)"| BE["FastAPI + SQLite<br/>Decoder & Streamer"]
-    PI -->|"Local Backup"| CSV["Session CSV Logger"]
-    BE -->|"JSON Telemetry Stream"| UI["Live Web Dashboard"]
+    GPS["NEO-6M GPS<br/>(6–7 Sats Serial)"] --> PI
+    CAN["CAN Sniffer<br/>(MCP2515 / TJA1050)"] -.->|"Listen-Only"| PI
+    PI -->|"32-Byte Frame + CRC-8<br/>(285/285 · 100% Pass)"| BE["FastAPI + SQLite<br/>Decoder & Streamer"]
+    PI -->|"Backup"| CSV["Session CSV Logger"]
+    BE -->|"JSON Stream"| UI["Live Telemetry Dashboard"]
 
     classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
     class PI,BE accent
@@ -289,10 +295,10 @@ flowchart LR
 
 | Pillar | Shipped Capabilities & Proof |
 |---|---|
-| **Local LLM & RAG Systems** | Local inference via **Ollama (`qwen3:8b`)**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline scoring harnesses |
-| **Privacy & Security Engineering** | Client + server PII scrubbing (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, zero external LLM API calls, Bar Council Rule 36 ethical guardrails |
-| **Embedded & Automotive Firmware** | Bare-metal register-level **STM32F103C8** C (zero HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + serial **NEO-6M GPS**, **CAN bus** sniffing, CRC-8 binary framing, hardware-priority AEB & dynamic torque limiting |
-| **Full-Stack & Data Pipelines** | **Flutter** (Web/Android/iOS), **FastAPI** + Pydantic V2, **Supabase** (Auth/Postgres/Storage/Realtime), **Firebase RTDB**, **Google Apps Script**, deterministic 6-stage ETL pipelines, **GitHub Actions CI** & `pytest` |
+| **Local LLM & RAG Systems** | Local inference via **Ollama (`qwen3:8b`)**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline evaluation harnesses |
+| **Privacy & Security Engineering** | Dual-side PII scrubbing (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, zero external LLM API calls, multi-wave security audits, Bar Council Rule 36 ethical guardrails |
+| **Embedded & Automotive Firmware** | Bare-metal register-level **STM32F103C8** C (zero HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware & servo kill-switch PoC, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + **NEO-6M GPS**, **CAN bus (`MCP2515`/`TJA1050`)**, CRC-8 binary framing, hardware-interrupt AEB & dynamic torque limiting |
+| **Full-Stack & Data Pipelines** | **Flutter** (Web/Android/iOS), **FastAPI** + Pydantic V2, **Supabase** (Auth/Postgres/Storage/Realtime), **Firebase RTDB**, **Google Apps Script**, deterministic 6-stage ETL pipelines, **GitHub Actions CI/CD** & `pytest` |
 
 <br>
 
@@ -351,19 +357,24 @@ flowchart LR
   </picture>
 </p>
 
-<p align="center">
+<table width="100%">
+<tr>
+<td width="42%" align="center" valign="middle">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=default" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=github_dark" alt="Top Languages by Commit" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=github_dark" width="100%" alt="Top Languages by Commit" />
   </picture>
-  &nbsp;
+</td>
+<td width="58%" align="center" valign="middle">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=default&hide_border=true&background=FFFFFF&ring=DC143C&fire=FF4C4C&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=57606A&sideLabels=57606A&dates=6B7280" />
-    <img src="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" alt="GitHub Streak Stats" />
+    <img src="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" width="100%" alt="GitHub Streak Stats" />
   </picture>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -389,5 +400,5 @@ Open_To:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,25:4d0000,50:8b0000,75:b22222,100:dc143c&height=100&section=footer" alt="Footer Banner" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 </p>
