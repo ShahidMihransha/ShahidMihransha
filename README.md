@@ -1,221 +1,393 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,25:4d0000,50:8b0000,75:b22222,100:dc143c&height=230&section=header&text=Shahid%20Mihransha&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=Full-Stack%20AI%20Engineer%20%E2%80%A2%20IoT%20Systems%20%E2%80%A2%20LegalTech%20Architect&descAlignY=56&descSize=16&descColor=ffcccc" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,25:4d0000,50:8b0000,75:b22222,100:dc143c&height=230&section=header&text=Shahid%20Mihransha&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=34&desc=Local-First%20AI%20Engineer%20%E2%80%A2%20Embedded%20%26%20IoT%20Systems%20%E2%80%A2%20Full-Stack%20Architect&descAlignY=56&descSize=15&descColor=ffcccc" alt="Shahid Mihransha Header Banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=700&height=70&lines=Building+privacy-first+AI+systems+that+run+locally;Flutter+%E2%80%A2+FastAPI+%E2%80%A2+Ollama+%E2%80%A2+RAG+Pipelines+%E2%80%A2+IoT" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=760&height=65&lines=Building+privacy-first+AI+systems+that+run+100%25+locally;STM32+%E2%80%A2+ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+CAN+%2F+OBD-II+%E2%80%A2+Autonomous+Safety;Flutter+%E2%80%A2+FastAPI+%E2%80%A2+LlamaIndex+%E2%80%A2+Cross-Encoder+RAG+%E2%80%A2+Supabase" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.05-dc143c?style=for-the-badge&labelColor=1a0000" />
-  <img src="https://img.shields.io/badge/BSA_Crescent_Institute-Chennai-b22222?style=for-the-badge&labelColor=1a0000" />
-  <img src="https://img.shields.io/badge/Class_of-2027-8b0000?style=for-the-badge&labelColor=1a0000" />
+  <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.05-dc143c?style=for-the-badge&labelColor=1a0000" alt="B.Tech CSE IoT CGPA 8.05" />
+  <img src="https://img.shields.io/badge/BSA_Crescent_Institute-Chennai-b22222?style=for-the-badge&labelColor=1a0000" alt="BSA Crescent Institute Chennai" />
+  <img src="https://img.shields.io/badge/Class_of-2027-8b0000?style=for-the-badge&labelColor=1a0000" alt="Class of 2027" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/shahidmihransha">
-    <img src="https://img.shields.io/badge/LinkedIn-shahidmihransha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-shahidmihransha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>&nbsp;
   <a href="mailto:ShahidMihransha@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ShahidMihransha-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-ShahidMihransha-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>&nbsp;
   <a href="https://github.com/ShahidMihransha">
-    <img src="https://img.shields.io/badge/GitHub-ShahidMihransha-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-ShahidMihransha-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShahidMihransha&label=Profile%20Views&color=dc143c&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=ShahidMihransha&label=Profile%20Views&color=dc143c&style=flat-square" alt="Profile Views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/ShahidMihransha?label=Followers&style=flat-square&color=b22222&labelColor=1a0000" />
+  <img src="https://img.shields.io/github/followers/ShahidMihransha?label=Followers&style=flat-square&color=b22222&labelColor=1a0000" alt="Followers" />
   &nbsp;
-  <img src="https://img.shields.io/github/stars/ShahidMihransha?label=Stars&style=flat-square&color=8b0000&labelColor=1a0000&affiliations=OWNER" />
+  <img src="https://img.shields.io/github/stars/ShahidMihransha?label=Stars&style=flat-square&color=8b0000&labelColor=1a0000&affiliations=OWNER" alt="Stars" />
 </p>
-
----
-
-## ◈ About
-
-I'm a third-year **B.Tech CSE (IoT)** student at BSA Crescent Institute, Chennai — building at the intersection of **local-first AI**, **full-stack product engineering**, and **embedded IoT systems**.
-
-Currently leading the technical architecture of **TechVakkil**, a privacy-first LegalTech platform where the LLM runs entirely on local hardware — zero user data ever touches an external API. I handle everything from the Flutter frontend and FastAPI backend to the RAG pipeline, Supabase database, and Ollama deployment.
-
-Beyond software, I design hardware-integrated systems — gesture-controlled vehicles with hardware-interrupt emergency braking, battery management systems with dynamic torque-limiting, and IoT energy monitors with autonomous safety cutoffs.
-
-**Open To:** Internships in AI/ML Engineering, Full-Stack Development, IoT Systems, or LegalTech — especially roles that value privacy-preserving AI and end-to-end product thinking.
-
----
-
-## ◈ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,java&theme=dark" />
+  <a href="#about"><img src="https://img.shields.io/badge/About-1a0000?style=flat-square&logo=readme&logoColor=dc143c" alt="Jump to About" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-1a0000?style=flat-square&logo=github&logoColor=dc143c" alt="Jump to Featured Projects" /></a>
+  <a href="#interactive-architectures"><img src="https://img.shields.io/badge/Architectures-1a0000?style=flat-square&logo=mermaid&logoColor=dc143c" alt="Jump to Interactive Architectures" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-1a0000?style=flat-square&logo=stackblitz&logoColor=dc143c" alt="Jump to Tech Stack" /></a>
+  <a href="#certifications"><img src="https://img.shields.io/badge/Certifications-1a0000?style=flat-square&logo=credly&logoColor=dc143c" alt="Jump to Certifications" /></a>
+  <a href="#github-analytics"><img src="https://img.shields.io/badge/Analytics-1a0000?style=flat-square&logo=chartdotjs&logoColor=dc143c" alt="Jump to GitHub Analytics" /></a>
 </p>
-<p align="center"><sub><b>Languages</b></sub></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0000,50:dc143c,100:1a0000&height=3" alt="Divider" />
+</p>
+
+## About
+
+<table width="100%">
+<tr>
+<td width="62%" valign="top">
+
+Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`), building end-to-end systems where **local-first AI**, **real-world embedded hardware**, and **full-stack product engineering** meet.
+
+- **Privacy-First AI Architecture:** Lead Technical Architect of **TechVakkil** *(private org, 600+ commits)* — a zero-cloud Indian LegalTech platform combining **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, and a 6-stage deterministic legal ETL pipeline.
+- **Automotive & Embedded Systems:** Served as **Team Lead** on the **Car Automation (LUS)** real-vehicle telematics internship (proven on a Maruti Suzuki Fronx via **Raspberry Pi 4 + ELM327 + NEO-6M GPS + CAN sniffing**), alongside bare-metal **STM32F103C8** register-level firmware, **ESP32** energy protection controllers, and **OpenCV/MediaPipe** safety robotics.
+
+</td>
+<td width="38%" valign="top">
+
+**At a Glance**
+
+| | |
+|---|---|
+| 🎓 **Degree** | B.Tech CSE (IoT) · `8.05 CGPA` |
+| 📍 **Location** | Chennai, India (`2027`) |
+| 🤖 **Flagship AI** | **TechVakkil** *(Private Org)* |
+| 🚘 **Flagship IoT** | **Car-Automation** *(Team Lead)* |
+| 🔥 **Activity** | `1,185+` GitHub Contributions |
+| 🎯 **Open To** | 2027 Internships & New-Grad Roles |
+
+</td>
+</tr>
+</table>
+
+> [!TIP]
+> **What I optimize for:** end-to-end ownership — from register-level microcontroller C and CRC-8 binary protocols up to quantized local RAG pipelines, CI test suites, and cross-platform UIs.
+
+---
+
+## Featured Projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ TechVakkil &nbsp; ![Private Org](https://img.shields.io/badge/Private_Org-Lead_Architect-8b0000?style=flat-square)
+
+Zero-cloud LegalTech platform for Indian citizens and advocates — all LLM inference runs locally via Ollama (`qwen3:8b`) with zero user data leaving the network.
+
+**Stack:** `Flutter` · `FastAPI` · `Ollama` · `LlamaIndex` · `ChromaDB` · `Supabase`  
+**Scale:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · 15 CI `pytest` suites
+
+🔒 *Private Organization Repository (600+ commits)*
+
+</td>
+<td width="50%" valign="top">
+
+### 🚘 Car Automation (LUS) &nbsp; ![Team Lead](https://img.shields.io/badge/Internship-Team_Lead-dc143c?style=flat-square)
+
+Real-vehicle telematics system capturing live OBD-II engine metrics and GPS coordinates over a custom 32-byte CRC-8 binary protocol into a live dashboard.
+
+**Stack:** `Raspberry Pi 4` · `Python` · `ELM327` · `NEO-6M GPS` · `CAN Bus` · `ESP32` · `FastAPI`  
+**Proof:** `285/285` road packets captured at **100% CRC-8 pass rate** on a Maruti Suzuki Fronx
+
+[📂 View Repository](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎛️ Smart Energy Monitoring Controller &nbsp; ![Dual Subsystem](https://img.shields.io/badge/STM32_+_ESP32-OliveIoT-b22222?style=flat-square)
+
+Dual-subsystem load monitoring & protection controller pairing an ESP32 + Firebase REST Web HMI with bare-metal register-level STM32F103C8T6 C firmware.
+
+**Stack:** `Bare-Metal STM32 C` · `ESP32` · `Firebase RTDB` · `HTML/JS HMI` · `Wokwi`  
+**Proof:** Zero HAL/CMSIS STM32 build (`0` warnings) + sticky fault latching & remote controls
+
+[📂 View Repo](https://github.com/ShahidMihransha/Smart-Energy-Monitoring-Controller) · [⚡ Wokwi Sim](https://wokwi.com/projects/467253221352231937) · [▶ Video Demo](https://youtu.be/OPhGDCqmpZg)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 IoT 4WD Smart Vehicle + BMS &nbsp; ![Robotics & CV](https://img.shields.io/badge/Robotics-OpenCV_+_ESP32-dc143c?style=flat-square)
+
+Webcam hand-gesture controlled 4WD skid-steer vehicle over WiFi UDP with edge Battery Management System and strict-priority autonomous safety overrides.
+
+**Stack:** `Python` · `OpenCV` · `MediaPipe` · `ESP32` · `C++` · `ACS712` · `HC-SR04`  
+**Safety:** `<15 cm` ultrasonic AEB · `>2.5 A` torque limiting (`200→100` PWM) · `1.5 s` failsafe
+
+[📂 View Repository](https://github.com/ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Smart Energy Management System &nbsp; ![Embedded Safety](https://img.shields.io/badge/ESP32-Smart_Breaker-8b0000?style=flat-square)
+
+ESP32 smart circuit breaker sampling load current and mains voltage every `300 ms` with sensor fault detection and overload-guarded manual re-arming.
+
+**Stack:** `ESP32` · `C++` · `ACS712` · `ZMPT101B` · `16×2 I²C LCD` · `5V Relay`  
+**Safety:** Automated overcurrent trip · 5-read wiring-fault check · refuses reset under overload
+
+[📂 View Repository](https://github.com/ShahidMihransha/Smart_Energy_Management_System)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 ARCANE 2026 Binary Battle &nbsp; ![Event Platform](https://img.shields.io/badge/Competition-Offline_Web-b22222?style=flat-square)
+
+Offline-resilient Round 2 quiz-grid web app compiled via Python into a single self-contained HTML bundle with organiser controls and Google Sheets sync.
+
+**Stack:** `Python 3` · `HTML5` · `JavaScript` · `Google Apps Script` · `JSON`  
+**Ops:** Packed SVG clues · per-team option shuffling · `Ctrl+Shift+O` panel · deduplicated sync
+
+[📂 View Repository](https://github.com/ShahidMihransha/binary-battle-round2)
+
+</td>
+</tr>
+</table>
+
 <br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,fastapi&theme=dark" />
-</p>
-<p align="center"><sub><b>Frontend & Backend</b></sub></p>
-<br>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,git,github,vscode,linux,arduino,raspberrypi&theme=dark" />
-</p>
-<p align="center"><sub><b>Databases, DevOps & Embedded</b></sub></p>
-<br>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Local_LLM-000000?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Framework-DC143C?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-FF4C4C?style=flat-square" />
-  <img src="https://img.shields.io/badge/HuggingFace-Embeddings-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/ESP32-Microcontroller-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/MediaPipe-Gesture_AI-0097A7?style=flat-square&logo=google&logoColor=white" />
-</p>
-
----
-
-## ◈ AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|--------|:-----------:|---------|
-| **LLM Deployment** | <img src="https://geps.dev/progress/100?color=dc143c" width="120" /> | Local inference with Ollama (Qwen3:8b), prompt engineering, 5-type query classifiers |
-| **RAG Pipelines** | <img src="https://geps.dev/progress/100?color=dc143c" width="120" /> | LlamaIndex + ChromaDB + BGE-small embeddings over Indian legal statutes |
-| **Privacy Engineering**| <img src="https://geps.dev/progress/100?color=dc143c" width="120" /> | PII scrubbing (Aadhaar, PAN, phone, email), on-device ML Kit OCR, zero-cloud architecture |
-| **Document AI** | <img src="https://geps.dev/progress/80?color=dc143c" width="120" /> | 10-type document classifier, automated PDF→Markdown pipelines, fidelity gates |
-| **ML Fundamentals** | <img src="https://geps.dev/progress/80?color=dc143c" width="120" /> | Model evaluation, benchmarking, HuggingFace ecosystem, embedding model selection |
-| **Computer Vision** | <img src="https://geps.dev/progress/60?color=dc143c" width="120" /> | OpenCV + MediaPipe gesture recognition for real-time vehicle control over UDP/TCP |
-
-</div>
-
----
-
-## ◈ Featured Projects
+> **Interactive Deep-Dives** — Click any card below to expand architecture notes, protocols, and live project screenshots.
 
 <details>
-<summary><b>⚖️ TechVakkil — Privacy-First AI Legal Guidance Platform</b></summary>
+<summary><b>⚖️ Deep-Dive: TechVakkil — Local RAG, 6-Stage Legal ETL & Privacy Guardrails</b></summary>
 <br>
 
-> AI-powered legal guidance and lawyer marketplace for India — where the LLM never phones home.
-
-TechVakkil democratizes access to Indian law by combining a locally-deployed LLM with a curated RAG pipeline over verified Indian legal statutes. Citizens describe their situation in plain language and receive structured legal guidance — with the right type of lawyer recommended when warranted. The entire AI stack runs on local hardware; no user data ever leaves the network.
-
-<div align="center">
-
-| Dimension | Details |
-|-----------|---------|
-| **Stack** | Flutter (web + mobile), FastAPI, Supabase (PostgreSQL), Ollama (Qwen3:8b), LlamaIndex, ChromaDB, HuggingFace BGE embeddings |
-| **AI Architecture** | 5-type query classifier, 10-type document analyzer, multi-turn context gathering, RAG with `similarity_top_k=8` |
-| **Scale** | 7+ Indian acts indexed, 13 verified lawyer profiles, persistent chat history, per-user document vault with Supabase Storage |
-| **Security** | RLS on all tables, PII scrubbing on client + server, on-device ML Kit OCR, private storage bucket, zero external API calls |
-| **Repository** | [`TechVakkil`](https://github.com/ShahidMihransha/TechVakkil) |
-
-</div>
-
-**Key surfaces:** AI Legal Chat · Document Analyzer · Lawyer Marketplace · Document Vault · Law Library
+- **Cross-Platform Product (`Flutter` / `Dart`):** Unified Web, Android, and iOS client with light/dark theme support, AI Legal Chat, 10-type Document Analyzer, Law Library, private Document Vault, Advocate Directory, and Supabase Realtime lawyer messaging.
+- **Local Inference & Retrieval (`FastAPI` + `Ollama` + `LlamaIndex` + `ChromaDB`):** Uses local `qwen3:8b`, a 5-type query classifier, multi-turn context gathering, section-aware statute chunking, configurable dense/hybrid BM25 + RRF retrieval, `BAAI/bge-small-en-v1.5` embeddings, cross-encoder reranking (`ms-marco-MiniLM-L-6-v2`), and automated statutory citation validation.
+- **Knowledge Base (`Law_data`):** Covers 9 central Indian Acts (*BNS 2023, BNSS 2023, BSA 2023, Consumer Protection 2019, Indian Contract 1872, Motor Vehicles 1988, RERA 2016, RTI 2005, Transfer of Property 1882*) + Government Procedures Guide via a deterministic 6-stage ETL pipeline (`extract → strip → structure → resolve → assemble → verify`).
+- **Privacy & Verification:** Dual-side PII scrubbing (Aadhaar, PAN, phone, email), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 ethical compliance, offline retrieval evaluation harness, and GitHub Actions CI (`flutter analyze`/`test` + 15 backend `pytest` suites).
 
 </details>
 
 <details>
-<summary><b>🚗 IoT-Enabled Smart Vehicle & Edge Battery Management System</b></summary>
+<summary><b>🚘 Deep-Dive: Car Automation (LUS) — Real-Vehicle OBD-II, GPS & CAN Telematics</b></summary>
 <br>
 
-> Gesture-controlled 4WD prototype with hardware-interrupt emergency braking and autonomous brownout prevention.
-
-Built a full-stack IoT vehicle where Python + OpenCV + MediaPipe recognizes hand gestures on a host machine, transmits drive commands over UDP/TCP to an ESP32 Vehicle Control Unit, which executes motor control via L298N drivers with hardware-interrupt Automatic Emergency Braking. A companion Battery Management System uses ACS712 current sensors and voltage dividers for real-time power load calculation, with dynamic torque-limiting that autonomously prevents electrical brownouts before they happen.
-
-<div align="center">
-
-| Dimension | Details |
-|-----------|---------|
-| **Stack** | C++, Python, OpenCV, MediaPipe, ESP32, L298N motor driver, ACS712 current sensor, UDP/TCP networking |
-| **Safety** | Hardware-interrupt AEB (not software-polled), dynamic torque curves based on live power budget, fail-safe motor cutoff |
-
-</div>
+- **Repository:** [`IoT-Internship-CarAutomation-LUS/Car-Automation`](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
+- **Leadership Scope:** Directed architecture, hardware bring-up, Maruti Suzuki Fronx road validation, listen-only CAN bus sniffing (brake/clutch/AC exploration), `v2.0.0` message schema governance, and PR review workflow.
+- **Telemetry Pipeline:** Raspberry Pi 4 polls engine PIDs via Bluetooth **ELM327** and coordinates via serial **NEO-6M GPS**, packs samples into a compact **32-byte binary frame with CRC-8 verification** (`285/285` packets verified in road testing), logs CSV locally, and streams decoded JSON to a **FastAPI + SQLite** backend and telemetry web dashboard.
+- **Actuation Scoping:** Evaluated OBD/CAN throttle spoofing (ruled out due to ECU rejection) and authored the hardware feasibility and costing spec for physical servo accelerator actuation, alongside early ESP32 GPS/CAN loopback bring-up.
 
 </details>
 
 <details>
-<summary><b>⚡ Smart Energy Management System</b></summary>
+<summary><b>🎛️ Deep-Dive: Smart Energy Monitoring Controller — Bare-Metal STM32 + Web HMI (🖼️ Screenshots)</b></summary>
 <br>
 
-> IoT smart circuit breaker with real-time energy monitoring and automated safety cutoffs.
+- **Repository:** [`ShahidMihransha/Smart-Energy-Monitoring-Controller`](https://github.com/ShahidMihransha/Smart-Energy-Monitoring-Controller) · [Wokwi Simulation](https://wokwi.com/projects/467253221352231937) · [Video Demo](https://youtu.be/OPhGDCqmpZg)
+- **Subsystem 1 — Cloud (`ESP32` + `Firebase` + `Web HMI`):** Reads voltage, current, frequency, and trip inputs; computes power and accumulated Wh; syncs `/energy` and `/commands` over REST (`WiFiClientSecure` + `HTTPClient`, zero third-party Firebase dependencies) with a live browser HMI supporting `AUTO`/`MANUAL` control and remote resets.
+- **Subsystem 2 — Standalone (`STM32F103C8T6`):** Bare-metal register-level C firmware (`stm32/main.c`) with an inline peripheral map (zero HAL/CMSIS, depends only on `<stdint.h>`) enforcing autonomous ADC sampling, energy accumulation, and sticky fault latching (`V < 180 V`, `V > 260 V`, `I > 25 A`, manual trip).
 
-Designed an ESP32-based energy monitoring system using ACS712 (current) and ZMPT101B (voltage) sensors that continuously calculates real-time power consumption. When unsafe electrical conditions are detected — overcurrent, overvoltage, or abnormal power factor — the system triggers automated relay-based safety cutoffs without human intervention.
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+  <img src="https://raw.githubusercontent.com/ShahidMihransha/Smart-Energy-Monitoring-Controller/main/screenshots/command-control.png" alt="Live Web HMI Dashboard" />
+  <br><sub><b>Live Web HMI Dashboard</b> — Real-time telemetry & remote mode/relay controls</sub>
+</td>
+<td width="50%" align="center">
+  <img src="https://raw.githubusercontent.com/ShahidMihransha/Smart-Energy-Monitoring-Controller/main/screenshots/stm32-compile.png" alt="STM32CubeIDE Bare-Metal Build" />
+  <br><sub><b>Bare-Metal STM32F103C8 Firmware</b> — Zero-HAL register-level C build (0 errors, 0 warnings)</sub>
+</td>
+</tr>
+</table>
 
-<div align="center">
+</details>
 
-| Dimension | Details |
-|-----------|---------|
-| **Stack** | ESP32, Arduino IDE, ACS712, ZMPT101B, 4-channel relay board |
-| **Safety** | Automated relay-triggered cutoffs during overcurrent, overvoltage, or abnormal load conditions |
+<details>
+<summary><b>🚗 Deep-Dive: IoT 4WD Smart Vehicle — Gesture UDP Link & 3-Tier Autonomous Safety</b></summary>
+<br>
 
-</div>
+- **Repository:** [`ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS`](https://github.com/ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS)
+- **Vision-to-Actuation Link:** Host Python script uses **OpenCV + MediaPipe Hands** (21 3D landmarks) to classify 6 hand gestures (`FORWARD`, `FORWARD_SLOW`, `BACKWARD`, `LEFT`, `RIGHT`, `STOP`) and transmits state changes over **WiFi UDP (port 4210)** to an **ESP32 VCU** driving 4 motors via an **L298N** H-bridge with live 16×2 I²C LCD status output.
+- **Strict-Priority Firmware Safety Loop:**
+  1. **Automatic Emergency Braking (AEB):** `HC-SR04` ultrasonic check (`<15 cm`) halts all motors unconditionally at the top of the loop.
+  2. **Dynamic Torque Limiting:** `ACS712` current sensing (`>2.5 A`) throttles PWM (`200 → 100`) to prevent brownouts and driver overcurrent.
+  3. **Network Failsafe:** `1500 ms` UDP heartbeat watchdog cuts motor power automatically if WiFi drops.
+
+</details>
+
+<details>
+<summary><b>⚡ Deep-Dive: Smart Energy Management System — ESP32 Smart Circuit Breaker</b></summary>
+<br>
+
+- **Repository:** [`ShahidMihransha/Smart_Energy_Management_System`](https://github.com/ShahidMihransha/Smart_Energy_Management_System)
+- **Measurement & Calibration:** Samples `ACS712` (5A Hall-effect current) and `ZMPT101B` (voltage via calibrated resistor divider) on the ESP32 12-bit ADC every `300 ms`, calculating apparent power (`V × I`) and updating a 16×2 I²C LCD.
+- **Protection & Wiring Guard:** Automatically trips the load relay on overcurrent (`>1.0 A` configurable threshold), flags disconnected/bad voltage sensor wiring after `5` consecutive zero ADC reads (`V:---`), and locks out manual reset until live current sampling confirms safe load levels.
+
+</details>
+
+<details>
+<summary><b>🧩 Deep-Dive: ARCANE 2026 Binary Battle — Offline-First Quiz Grid & Sheets Sync</b></summary>
+<br>
+
+- **Repository:** [`ShahidMihransha/binary-battle-round2`](https://github.com/ShahidMihransha/binary-battle-round2)
+- **Build Pipeline (`build.py`):** Validates `src/config.json` (station codes, 9-question sets, exact answer matching), packs questions and SVG clues into a single offline-capable HTML file (`dist/arcane-round2.html`), and shuffles answer options per team.
+- **Resilience & Cloud Sync:** Persists timer/progress across refreshes, unlocks an organiser console (`Ctrl+Shift+O` or 5× logo tap) with CSV backup export and pending-result retry, and syncs deduplicated scores to Google Sheets via **Google Apps Script** (`apps-script/Code.gs`).
 
 </details>
 
 ---
 
-## ◈ Certifications
+## Interactive Architectures
+
+> *Use GitHub's built-in diagram toolbar (top-right on hover) to **zoom, pan, and inspect** both system pipelines.*
+
+**1. TechVakkil — Zero-Cloud Privacy-First Legal RAG Pipeline**
+
+```mermaid
+flowchart LR
+    U["Flutter Client<br/>(Web · Android · iOS)"] -->|"HTTPS + Client PII Scrub"| API["FastAPI Backend<br/>(Pydantic V2 + Server PII Scrub)"]
+    API -->|"5-Type Classifier + Context"| RAG["LlamaIndex RAG Engine"]
+    RAG -->|"Dense / Hybrid BM25 + RRF"| VDB["ChromaDB<br/>(BGE-small-en-v1.5 · 9 Acts)"]
+    VDB -->|"Top-30 Candidates"| RR["Cross-Encoder Reranker<br/>(ms-marco-MiniLM-L-6-v2)"]
+    RR -->|"Top-K Validated Sections"| LLM["Local Ollama<br/>(qwen3:8b · Zero Cloud)"]
+    LLM -->|"Citation Check + Disclaimer"| API
+    U <-->|"Auth · RLS Vault · Realtime Chat"| SB["Supabase<br/>(PostgreSQL + Storage + Realtime)"]
+
+    classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
+    class LLM,RR accent
+```
+
+**2. Car Automation (LUS) — Real-Vehicle OBD-II, GPS & Binary Telemetry Pipeline**
+
+```mermaid
+flowchart LR
+    OBD["Maruti Fronx OBD-II<br/>(ELM327 Bluetooth)"] --> PI["Raspberry Pi 4<br/>Acquisition Node"]
+    GPS["NEO-6M GPS<br/>(Serial NMEA)"] --> PI
+    CAN["Listen-Only CAN Sniffer<br/>(Brake / Clutch / AC)"] -.->|"In Progress"| PI
+    PI -->|"32-Byte Binary Frame<br/>+ CRC-8 (285/285 Pass)"| BE["FastAPI + SQLite<br/>Decoder & Streamer"]
+    PI -->|"Local Backup"| CSV["Session CSV Logger"]
+    BE -->|"JSON Telemetry Stream"| UI["Live Web Dashboard"]
+
+    classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
+    class PI,BE accent
+```
+
+---
+
+## Tech Stack
+
+| Pillar | Shipped Capabilities & Proof |
+|---|---|
+| **Local LLM & RAG Systems** | Local inference via **Ollama (`qwen3:8b`)**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline scoring harnesses |
+| **Privacy & Security Engineering** | Client + server PII scrubbing (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, zero external LLM API calls, Bar Council Rule 36 ethical guardrails |
+| **Embedded & Automotive Firmware** | Bare-metal register-level **STM32F103C8** C (zero HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + serial **NEO-6M GPS**, **CAN bus** sniffing, CRC-8 binary framing, hardware-priority AEB & dynamic torque limiting |
+| **Full-Stack & Data Pipelines** | **Flutter** (Web/Android/iOS), **FastAPI** + Pydantic V2, **Supabase** (Auth/Postgres/Storage/Realtime), **Firebase RTDB**, **Google Apps Script**, deterministic 6-stage ETL pipelines, **GitHub Actions CI** & `pytest` |
+
+<br>
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,js,html,css,java&theme=dark" alt="Languages" />
+</p>
+<p align="center"><sub><b>Languages</b> — Python · Dart · C++ · C · JavaScript · HTML5 · CSS3 · Java</sub></p>
+<br>
 
-**Amazon Web Services**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,fastapi,supabase,firebase,postgres,sqlite&theme=dark" alt="Frameworks and Databases" />
+</p>
+<p align="center"><sub><b>Frameworks & Data</b> — Flutter · FastAPI · Supabase · Firebase · PostgreSQL · SQLite</sub></p>
+<br>
 
-![AWS IoT SiteWise](https://img.shields.io/badge/AWS_IoT_SiteWise-2026-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,git,github,githubactions,vscode&theme=dark" alt="Hardware and DevOps" />
+</p>
+<p align="center"><sub><b>Hardware, OS & DevOps</b> — Arduino/ESP32 · Raspberry Pi · Linux · Git · GitHub · GitHub Actions · VS Code</sub></p>
+<br>
 
-**HackerRank**
-
-![SQL Advanced](https://img.shields.io/badge/SQL_Advanced-Certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
-
-**IIT Bombay — Spoken Tutorial**
-
-![Python](https://img.shields.io/badge/Python_3.4.3-95%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/Advanced_C++-85%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Certified-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Ollama-Local_LLM_(Qwen3:8b)-000000?style=flat-square" alt="Ollama" />
+  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-DC143C?style=flat-square" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-FF4C4C?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/HuggingFace-Embeddings_%26_Reranker-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/STM32-Bare--Metal_C-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-WiFi_%2F_ADC_%2F_CAN-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/OBD--II_%2F_CAN-Vehicle_Telematics-8B0000?style=flat-square" alt="OBD-II and CAN" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MediaPipe-Gesture_AI-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-Sheets_Automation-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Apps Script" />
 </p>
 
 ---
 
-## ◈ GitHub Analytics
+## Certifications
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ShahidMihransha&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=FF4C4C&icon_color=DC143C&text_color=c9d1d9&ring_color=DC143C" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" />
+  <img src="https://img.shields.io/badge/AWS_IoT_SiteWise-2026-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS IoT SiteWise" />
+  <img src="https://img.shields.io/badge/HackerRank_SQL_Advanced-Certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank SQL Advanced" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Python-95%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="IIT Bombay Python" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Advanced_C++-85%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="IIT Bombay Advanced C++" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Linux-Certified-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="IIT Bombay Linux" />
 </p>
 
 ---
 
-## ◈ Current Focus
+## GitHub Analytics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShahidMihransha&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShahidMihransha&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShahidMihransha&theme=github_dark" alt="Shahid Mihransha GitHub Profile Summary" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShahidMihransha&theme=github_dark" alt="Top Languages by Commit" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=default&hide_border=true&background=FFFFFF&ring=DC143C&fire=FF4C4C&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=57606A&sideLabels=57606A&dates=6B7280" />
+    <img src="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" alt="GitHub Streak Stats" />
+  </picture>
+</p>
+
+---
+
+## Current Focus
 
 ```yaml
-Learning:
-  - Advanced RAG architectures (semantic chunking, hybrid search, re-ranking)
-  - Embedded ML on ESP32 (TinyML, TensorFlow Lite Micro)
-  - System design for production-grade local AI deployments
-
 Building:
-  - TechVakkil — shipping AI-to-lawyer referral triggers, case law research pipeline
-  - Data pipeline for processing Indian legal acts (PDF → Markdown → RAG-ready)
+  - TechVakkil Phase 4–5 (Hindi/Tamil multilingual support, guided document drafting, case-law RAG)
+  - Deterministic legal document ETL & offline retrieval evaluation pipelines
 
 Exploring:
-  - Privacy-preserving federated learning for legal AI
-  - Edge computing for autonomous safety systems
-  - Multilingual NLP for Hindi and Tamil legal text
+  - Hybrid sparse + dense retrieval optimization & quantized local LLM serving
+  - Embedded TinyML & CAN-bus reverse engineering for automotive safety/telemetry
 
-Open To:
-  - AI/ML Engineering Internships
-  - Full-Stack Development Roles
-  - IoT & Embedded Systems Projects
-  - LegalTech & GovTech Collaborations
+Open_To:
+  - AI / ML Engineering Internships & 2027 New-Grad Roles
+  - Embedded & IoT Systems Engineering
+  - Full-Stack Product Engineering & LegalTech
+```
+
+<p align="center">
+  <a href="#top"><sub>▲ Back to top</sub></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,25:4d0000,50:8b0000,75:b22222,100:dc143c&height=100&section=footer" alt="Footer Banner" />
+</p>
