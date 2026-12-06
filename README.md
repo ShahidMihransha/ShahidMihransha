@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/header-banner.svg" width="100%" alt="Shahid Mihransha — Local-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Shahid Mihransha — Privacy-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=55&lines=Building+privacy-first+AI+systems+that+run+100%25+locally;STM32+%E2%80%A2+ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+CAN+%2F+OBD-II+%E2%80%A2+Autonomous+Safety;Flutter+%E2%80%A2+FastAPI+%E2%80%A2+LlamaIndex+%E2%80%A2+Cross-Encoder+RAG+%E2%80%A2+Supabase" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=55&lines=Building+privacy-first+AI+systems+with+Ollama+%26+Sarvam+AI;STM32+%E2%80%A2+ESP32+%E2%80%A2+Raspberry+Pi+%E2%80%A2+CAN+%2F+OBD-II+%E2%80%A2+Autonomous+Safety;Flutter+%E2%80%A2+FastAPI+%E2%80%A2+LlamaIndex+%E2%80%A2+Cross-Encoder+RAG+%E2%80%A2+Supabase" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.17-dc143c?style=for-the-badge&labelColor=1a0000" alt="B.Tech CSE IoT CGPA 8.17" />
   <img src="https://img.shields.io/badge/BSA_Crescent_Institute-Chennai-b22222?style=for-the-badge&labelColor=1a0000" alt="BSA Crescent Institute Chennai" />
-  <img src="https://img.shields.io/badge/Class_of-2027-8b0000?style=for-the-badge&labelColor=1a0000" alt="Class of 2027" />
+  <img src="https://img.shields.io/badge/Class_of_2027-8b0000?style=for-the-badge&labelColor=1a0000" alt="Class of 2027" />
 </p>
 
 <p align="center">
@@ -51,15 +51,15 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="top">
+<td width="60%" valign="top">
 
-Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`), building end-to-end systems where **local-first AI**, **real-world embedded hardware**, and **full-stack product engineering** meet.
+Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai** (`Class of 2027`), building end-to-end systems where **privacy-first AI**, **real-world embedded hardware**, and **full-stack product engineering** meet.
 
-- **Privacy-First AI Architecture:** Lead Technical Architect of **TechVakkil** *(private org, 600+ commits, Jan 2026 – Present)* — a zero-cloud Indian LegalTech platform combining **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)**, section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage deterministic legal ETL pipeline, and multi-wave security audits.
+- **Privacy-First AI Architecture:** Lead Technical Architect of **TechVakkil** *(private org, 600+ commits, Jan 2026 – Present)* — a privacy-first Indian LegalTech platform combining **Flutter**, **FastAPI**, **Ollama (`qwen3:8b`)** + **Sarvam AI**, section-aware **ChromaDB + Cross-Encoder** RAG, dual-side PII scrubbing, a 6-stage deterministic legal ETL pipeline, and multi-wave security audits.
 - **Automotive & Embedded Systems:** Served as **Car Automation Intern & Team Lead** (6-person team) at **Let Us Support India Pvt Ltd** *(Jun – Jul 2026)* — delivering live **Maruti Suzuki Fronx** OBD-II/GPS telemetry over a custom CRC-8 binary protocol, an **ESP32 servo actuation PoC with hardware kill-switch interlock**, and listen-only **CAN (`MCP2515`/`TJA1050`)** research, alongside bare-metal **STM32F103C8** firmware and **OpenCV/MediaPipe** safety robotics.
 
 </td>
-<td width="38%" valign="top">
+<td width="40%" valign="top">
 
 **At a Glance**
 
@@ -69,7 +69,7 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 | 📍 **Location** | Chennai, India (`2027`) |
 | 🤖 **Flagship AI** | **TechVakkil** *(Private Org)* |
 | 🚘 **Internship** | **Let Us Support India** *(Team Lead)* |
-| 🔥 **Activity** | `1,185+` GitHub Contributions |
+| 🔥 **Activity** | `1,191` Contributions · Peak `65/day` *(Dec 5, 2026)* |
 | 🎯 **Open To** | 2027 Internships & New-Grad Roles |
 
 </td>
@@ -77,7 +77,7 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 </table>
 
 > [!TIP]
-> **What I optimize for:** end-to-end ownership — from register-level microcontroller C and CRC-8 binary protocols up to quantized local RAG pipelines, automated CI test suites, and cross-platform UIs.
+> **What I optimize for:** end-to-end ownership — from register-level microcontroller C and CRC-8 binary protocols up to hybrid **Ollama + Sarvam AI** RAG pipelines, automated CI test suites, and cross-platform UIs.
 
 ---
 
@@ -89,9 +89,9 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 
 ### ⚖️ TechVakkil &nbsp; ![Private Org](https://img.shields.io/badge/Private_Org-Lead_Architect-8b0000?style=flat-square)
 
-Zero-cloud LegalTech platform for Indian citizens and advocates — all LLM inference runs locally via Ollama (`qwen3:8b`) with zero user data leaving the network.
+Privacy-first LegalTech platform for Indian citizens and advocates — combining local **Ollama (`qwen3:8b`)** inference and **Sarvam AI** behind client + server PII scrubbing.
 
-**Stack:** `Flutter` · `FastAPI` · `Ollama` · `LlamaIndex` · `ChromaDB` · `Supabase`  
+**Stack:** `Flutter` · `FastAPI` · `Ollama` · `Sarvam AI` · `LlamaIndex` · `ChromaDB` · `Supabase`  
 **Scale:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · Multi-wave audit & CI test suite
 
 🔒 *Private Organization Repository (600+ commits)*
@@ -169,13 +169,13 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 > **Interactive Deep-Dives** — Click any card below to expand architecture notes, protocols, and live project screenshots.
 
 <details>
-<summary><b>⚖️ Deep-Dive: TechVakkil — Local RAG, 6-Stage Legal ETL & Security Audits</b></summary>
+<summary><b>⚖️ Deep-Dive: TechVakkil — Hybrid RAG (Ollama + Sarvam AI), 6-Stage Legal ETL & Security Audits</b></summary>
 <br>
 
 - **Cross-Platform Product (`Flutter` / `Dart`):** Unified Web, Android, and iOS client with light/dark theme support, AI Legal Chat, 10-type Document Analyzer, Law Library, private Document Vault, Advocate Directory, and Supabase Realtime lawyer messaging.
-- **Local Inference & Retrieval (`FastAPI` + `Ollama` + `LlamaIndex` + `ChromaDB`):** Uses local `qwen3:8b`, a 5-type query classifier, multi-turn context gathering, section-aware statute chunking, configurable dense/hybrid BM25 + RRF retrieval, `BAAI/bge-small-en-v1.5` embeddings, cross-encoder reranking (`ms-marco-MiniLM-L-6-v2`), and automated statutory citation validation.
+- **Hybrid AI & Retrieval (`FastAPI` + `Ollama` + `Sarvam AI` + `LlamaIndex` + `ChromaDB`):** Combines local `qwen3:8b` inference and **Sarvam AI** with a 5-type query classifier, multi-turn context gathering, section-aware statute chunking, configurable dense/hybrid BM25 + RRF retrieval, `BAAI/bge-small-en-v1.5` embeddings, cross-encoder reranking (`ms-marco-MiniLM-L-6-v2`), and automated statutory citation validation.
 - **Knowledge Base (`Law_data`):** Covers 9 central Indian Acts (*BNS 2023, BNSS 2023, BSA 2023, Consumer Protection 2019, Indian Contract 1872, Motor Vehicles 1988, RERA 2016, RTI 2005, Transfer of Property 1882*) + Government Procedures Guide via a deterministic 6-stage ETL pipeline (`extract → strip → structure → resolve → assemble → verify`).
-- **Privacy, Audit & CI/CD:** Dual-side PII scrubbing (Aadhaar, PAN, phone, email), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 ethical compliance, multi-wave security audits, offline retrieval evaluation harness, and automated GitHub Actions CI (`flutter analyze`/`test` + `pytest` suites, catching pre-launch defects including an irreversible Android package-naming issue).
+- **Privacy, Audit & CI/CD:** Dual-side PII scrubbing (strips Aadhaar, PAN, phone, and email before AI processing), on-device Google ML Kit OCR, Supabase Row-Level Security (RLS), Bar Council Rule 36 ethical compliance, multi-wave security audits, offline retrieval evaluation harness, and automated GitHub Actions CI (`flutter analyze`/`test` + `pytest` suites, catching pre-launch defects including an irreversible Android package-naming issue).
 
 </details>
 
@@ -252,7 +252,7 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 
 > *Use GitHub's built-in diagram toolbar (top-right on hover) to **zoom, pan, and inspect** both system pipelines.*
 
-**1. TechVakkil — Zero-Cloud Privacy-First Legal RAG Pipeline**
+**1. TechVakkil — Privacy-First Hybrid Legal RAG Pipeline (Ollama + Sarvam AI)**
 
 ```mermaid
 flowchart TD
@@ -261,14 +261,14 @@ flowchart TD
     API["FastAPI + Pydantic V2<br/>Server PII Scrub + 5-Type Classifier"]
     RAG["LlamaIndex + ChromaDB<br/>Hybrid BM25+RRF · BGE-small · 9 Acts"]
     RR["Cross-Encoder Reranker<br/>ms-marco-MiniLM-L-6-v2"]
-    LLM["Local Ollama (qwen3:8b)<br/>Citation Validator · Zero Cloud"]
+    LLM["Hybrid AI Layer<br/>Local Ollama (qwen3:8b) + Sarvam AI"]
 
     U <-->|"Realtime + Storage"| SB
     U -->|"HTTPS Query / Doc"| API
     API --> RAG
     RAG -->|"Top-30 Candidates"| RR
     RR -->|"Top-K Validated"| LLM
-    LLM -->|"Grounded Response + Disclaimer"| U
+    LLM -->|"Citation Validator + Disclaimer"| U
 
     classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
     class LLM,RR accent
@@ -295,8 +295,8 @@ flowchart LR
 
 | Pillar | Shipped Capabilities & Proof |
 |---|---|
-| **Local LLM & RAG Systems** | Local inference via **Ollama (`qwen3:8b`)**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline evaluation harnesses |
-| **Privacy & Security Engineering** | Dual-side PII scrubbing (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, zero external LLM API calls, multi-wave security audits, Bar Council Rule 36 ethical guardrails |
+| **Hybrid AI & RAG Systems** | Hybrid inference via **Ollama (`qwen3:8b`)** & **Sarvam AI**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline evaluation harnesses |
+| **Privacy & Security Engineering** | Dual-side PII scrubbing before AI processing (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, multi-wave security audits, Bar Council Rule 36 ethical guardrails |
 | **Embedded & Automotive Firmware** | Bare-metal register-level **STM32F103C8** C (zero HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware & servo kill-switch PoC, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + **NEO-6M GPS**, **CAN bus (`MCP2515`/`TJA1050`)**, CRC-8 binary framing, hardware-interrupt AEB & dynamic torque limiting |
 | **Full-Stack & Data Pipelines** | **Flutter** (Web/Android/iOS), **FastAPI** + Pydantic V2, **Supabase** (Auth/Postgres/Storage/Realtime), **Firebase RTDB**, **Google Apps Script**, deterministic 6-stage ETL pipelines, **GitHub Actions CI/CD** & `pytest` |
 
@@ -321,8 +321,9 @@ flowchart LR
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Local_LLM_(Qwen3:8b)-000000?style=flat-square" alt="Ollama" />
-  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-DC143C?style=flat-square" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/Ollama-Qwen3:8b-000000?style=flat-square" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Sarvam_AI-Indian_Language_AI-DC143C?style=flat-square" alt="Sarvam AI" />
+  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-B22222?style=flat-square" alt="LlamaIndex" />
   <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-FF4C4C?style=flat-square" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/HuggingFace-Embeddings_%26_Reranker-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace" />
   <img src="https://img.shields.io/badge/STM32-Bare--Metal_C-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
@@ -376,17 +377,23 @@ flowchart LR
 </tr>
 </table>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Peak_Day-65_Contributions_(Dec_5,_2026)-dc143c?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0000" alt="Peak Day 65 Contributions on December 5, 2026" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Total_Contributions-1,191-8b0000?style=for-the-badge&logo=git&logoColor=white&labelColor=1a0000" alt="Total Contributions 1,191" />
+</p>
+
 ---
 
 ## Current Focus
 
 ```yaml
 Building:
-  - TechVakkil Phase 4–5 (Hindi/Tamil multilingual support, guided document drafting, case-law RAG)
+  - TechVakkil Phase 4–5 (Hindi/Tamil multilingual support, Sarvam AI integration, guided drafting, case-law RAG)
   - Deterministic legal document ETL & offline retrieval evaluation pipelines
 
 Exploring:
-  - Hybrid sparse + dense retrieval optimization & quantized local LLM serving
+  - Hybrid sparse + dense retrieval optimization & Ollama / Sarvam AI orchestration
   - Embedded TinyML & CAN-bus reverse engineering for automotive safety/telemetry
 
 Open_To:
