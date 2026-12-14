@@ -1,5 +1,11 @@
+<a name="top"></a>
+
 <p align="center">
-  <img src="./assets/header-banner.svg" width="100%" alt="Shahid Mihransha | Privacy-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-dark.svg" width="100%" alt="Shahid Mihransha | Privacy-First AI Engineer, Embedded & IoT Systems, Full-Stack Architect" />
+  </picture>
 </p>
 
 <p align="center">
@@ -9,45 +15,41 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.17-dc143c?style=for-the-badge&labelColor=1a0000" alt="B.Tech CSE IoT CGPA 8.17" />
-  <img src="https://img.shields.io/badge/BSA_Crescent_Institute-Chennai-b22222?style=for-the-badge&labelColor=1a0000" alt="BSA Crescent Institute Chennai" />
-  <img src="https://img.shields.io/badge/Class_of_2027-8b0000?style=for-the-badge&labelColor=1a0000" alt="Class of 2027" />
+  <img src="https://img.shields.io/badge/B.Tech_CSE_(IoT)-CGPA_8.17-DC143C?style=for-the-badge&labelColor=0D1117" alt="B.Tech CSE IoT CGPA 8.17" />
+  <img src="https://img.shields.io/badge/BSA_Crescent_Institute-Chennai-8B0000?style=for-the-badge&labelColor=0D1117" alt="BSA Crescent Institute Chennai" />
+  <img src="https://img.shields.io/badge/Class_of-2027-DC143C?style=for-the-badge&labelColor=0D1117" alt="Class of 2027" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shahidmihransha">
-    <img src="https://img.shields.io/badge/LinkedIn-shahidmihransha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="mailto:ShahidMihransha@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ShahidMihransha-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>&nbsp;
-  <a href="https://github.com/ShahidMihransha">
-    <img src="https://img.shields.io/badge/GitHub-ShahidMihransha-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://linkedin.com/in/shahidmihransha"><img src="https://img.shields.io/badge/LinkedIn-shahidmihransha-8B0000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ShahidMihransha@gmail.com"><img src="https://img.shields.io/badge/Email-ShahidMihransha-DC143C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/ShahidMihransha"><img src="https://img.shields.io/badge/GitHub-ShahidMihransha-8B0000?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ShahidMihransha&label=Profile%20Views&color=dc143c&style=flat-square" alt="Profile Views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/ShahidMihransha?label=Followers&style=flat-square&color=b22222&labelColor=1a0000" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/ShahidMihransha?label=Followers&style=flat-square&color=8B0000&labelColor=0D1117" alt="Followers" />
   &nbsp;
-  <img src="https://img.shields.io/github/stars/ShahidMihransha?label=Stars&style=flat-square&color=8b0000&labelColor=1a0000&affiliations=OWNER" alt="Stars" />
+  <img src="https://img.shields.io/github/stars/ShahidMihransha?label=Stars&style=flat-square&color=DC143C&labelColor=0D1117&affiliations=OWNER" alt="Stars" />
 </p>
 
 <p align="center">
-  <a href="#about"><img src="https://img.shields.io/badge/About-1a0000?style=flat-square&logo=readme&logoColor=dc143c" alt="Jump to About" /></a>
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-1a0000?style=flat-square&logo=github&logoColor=dc143c" alt="Jump to Featured Projects" /></a>
-  <a href="#interactive-architectures"><img src="https://img.shields.io/badge/Architectures-1a0000?style=flat-square&logo=mermaid&logoColor=dc143c" alt="Jump to Interactive Architectures" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-1a0000?style=flat-square&logo=stackblitz&logoColor=dc143c" alt="Jump to Tech Stack" /></a>
-  <a href="#certifications"><img src="https://img.shields.io/badge/Certifications-1a0000?style=flat-square&logo=credly&logoColor=dc143c" alt="Jump to Certifications" /></a>
-  <a href="#github-analytics"><img src="https://img.shields.io/badge/Analytics-1a0000?style=flat-square&logo=chartdotjs&logoColor=dc143c" alt="Jump to GitHub Analytics" /></a>
+  <a href="#about"><img src="https://img.shields.io/badge/About-0D1117?style=flat-square&logo=readme&logoColor=DC143C" alt="Jump to About" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-0D1117?style=flat-square&logo=github&logoColor=DC143C" alt="Jump to Featured Projects" /></a>
+  <a href="#interactive-architectures"><img src="https://img.shields.io/badge/Architectures-0D1117?style=flat-square&logo=mermaid&logoColor=DC143C" alt="Jump to Interactive Architectures" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-0D1117?style=flat-square&logo=stackblitz&logoColor=DC143C" alt="Jump to Tech Stack" /></a>
+  <a href="#certifications"><img src="https://img.shields.io/badge/Certifications-0D1117?style=flat-square&logo=coursera&logoColor=DC143C" alt="Jump to Certifications" /></a>
+  <a href="#github-analytics"><img src="https://img.shields.io/badge/Analytics-0D1117?style=flat-square&logo=chartdotjs&logoColor=DC143C" alt="Jump to GitHub Analytics" /></a>
+  <a href="#current-focus"><img src="https://img.shields.io/badge/Focus-0D1117?style=flat-square&logo=yaml&logoColor=DC143C" alt="Jump to Current Focus" /></a>
 </p>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
-## About
+<a name="about"></a>
+<p><img src="./assets/sections/about.svg" width="100%" alt="01 · About" /></p>
 
 <table width="100%">
 <tr>
@@ -63,17 +65,17 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 <td width="44%" valign="top">
 
 | Profile | Details |
-|---|---|
-| 🎓 **Degree** | B.Tech CSE (IoT) · `8.17 CGPA` |
-| 🏫 **College** | BSA Crescent Institute, Chennai |
-| 📜 **Class 12** | NIMS Sharjah, UAE (`CBSE · 80%`) |
-| 🤖 **Flagship AI** | **TechVakkil** *(Private · 600+ commits)* |
-| 🚘 **Internship** | **Let Us Support India** *(Team Lead)* |
-| 💻 **Languages** | `C` · `C++` · `Python` · `Dart` · `SQL` |
-| 🔧 **Platforms** | `STM32` · `ESP32` · `Raspberry Pi` · `Flutter` |
-| 🔥 **GitHub** | `1,191` Contributions · Peak `65/day` *(Dec 5)* |
-| 🗣️ **Spoken** | `English` · `Tamil` · `Hindi` |
-| 🎯 **Open To** | 2027 Internships & New-Grad Roles |
+|:--|:--|
+| **Degree** | B.Tech CSE (IoT) · `8.17 CGPA` |
+| **College** | BSA Crescent Institute, Chennai |
+| **Class 12** | NIMS Sharjah, UAE · `CBSE · 80%` |
+| **Flagship AI** | **TechVakkil** · *Private, 600+ commits* |
+| **Internship** | **Let Us Support India** · *Team Lead* |
+| **Languages** | `C` · `C++` · `Python` · `Dart` · `SQL` |
+| **Platforms** | `STM32` · `ESP32` · `Raspberry Pi` · `Flutter` |
+| **Based In** | Chennai, India |
+| **Spoken** | `English` · `Tamil` · `Hindi` |
+| **Open To** | 2027 Internships & New-Grad Roles |
 
 </td>
 </tr>
@@ -82,86 +84,107 @@ Final-year **B.Tech CSE (IoT)** student at **B.S. Abdur Rahman Crescent Institut
 > [!TIP]
 > I work across the full stack, from bare-metal microcontroller C and binary telemetry protocols up to Flutter apps, FastAPI services, and hybrid **Ollama + Sarvam AI** RAG pipelines.
 
----
+<br>
 
-## Featured Projects
+<a name="featured-projects"></a>
+<p><img src="./assets/sections/featured-projects.svg" width="100%" alt="02 · Featured Projects" /></p>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### ⚖️ TechVakkil &nbsp; ![Private Org](https://img.shields.io/badge/Private_Org-Lead_Architect-8b0000?style=flat-square)
+### TechVakkil
+
+<img src="https://img.shields.io/badge/Lead_Architect-Private_Org-DC143C?style=flat-square&labelColor=0D1117" alt="Lead Architect, Private Org" />
+<img src="https://img.shields.io/badge/Domain-AI_LegalTech-8B0000?style=flat-square&labelColor=0D1117" alt="Domain AI LegalTech" />
 
 Privacy-first LegalTech platform for Indian citizens and advocates, combining local **Ollama (`qwen3:8b`)** inference and **Sarvam AI** behind client and server PII scrubbing.
 
 **Stack:** `Flutter` · `FastAPI` · `Ollama` · `Sarvam AI` · `LlamaIndex` · `ChromaDB` · `Supabase`  
-**Scale:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · Multi-wave audit & CI test suite
+**Highlights:** 9 central Acts · 6-stage `Law_data` ETL · Cross-Encoder reranking · Multi-wave audit & CI test suite
 
-🔒 *Private Organization Repository (600+ commits)*
+<img src="https://img.shields.io/badge/Private_Repository-600%2B_Commits-0D1117?style=flat-square&logo=github&logoColor=white&labelColor=8B0000" alt="Private repository, 600+ commits" />
 
 </td>
 <td width="50%" valign="top">
 
-### 🚘 Car Automation (LUS) &nbsp; ![Team Lead](https://img.shields.io/badge/Let_Us_Support-Team_Lead-dc143c?style=flat-square)
+### Car Automation (LUS)
+
+<img src="https://img.shields.io/badge/Team_Lead-Let_Us_Support_India-DC143C?style=flat-square&labelColor=0D1117" alt="Team Lead, Let Us Support India" />
+<img src="https://img.shields.io/badge/Domain-Vehicle_Telematics-8B0000?style=flat-square&labelColor=0D1117" alt="Domain Vehicle Telematics" />
 
 Real-vehicle telematics internship (6-person team) capturing live OBD-II engine metrics and GPS coordinates over a custom 32-byte CRC-8 binary protocol.
 
 **Stack:** `Raspberry Pi 4` · `Python` · `ELM327` · `NEO-6M GPS` · `CAN (MCP2515)` · `ESP32` · `FastAPI`  
-**Proof:** `285/285` packets at **100% CRC-8 integrity** (RPM `688-3,126`, GPS `6-7` sats) + servo kill-switch PoC
+**Highlights:** `285/285` packets at **100% CRC-8 integrity** (RPM `688-3,126`, GPS `6-7` sats) + servo kill-switch PoC
 
-[📂 View Repository](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
+<a href="https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=white" alt="View Repository" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎛️ Smart Energy Monitoring Controller &nbsp; ![Dual Subsystem](https://img.shields.io/badge/STM32_+_ESP32-Dual_Subsystem-b22222?style=flat-square)
+### Smart Energy Monitoring Controller
+
+<img src="https://img.shields.io/badge/STM32_+_ESP32-Dual_Subsystem-DC143C?style=flat-square&labelColor=0D1117" alt="STM32 and ESP32 dual subsystem" />
+<img src="https://img.shields.io/badge/Domain-Energy_Protection-8B0000?style=flat-square&labelColor=0D1117" alt="Domain Energy Protection" />
 
 Dual-subsystem load monitoring and protection controller pairing an ESP32 + Firebase REST Web HMI with bare-metal register-level STM32F103C8T6 C firmware.
 
 **Stack:** `Bare-Metal STM32 C` · `ESP32` · `Firebase RTDB` · `HTML/JS HMI` · `Wokwi`  
-**Proof:** Zero HAL/CMSIS STM32 build (`0` warnings) + sticky fault latching & remote controls
+**Highlights:** Zero HAL/CMSIS STM32 build (`0` warnings) + sticky fault latching & remote controls
 
-[📂 View Repo](https://github.com/ShahidMihransha/Smart-Energy-Monitoring-Controller) · [⚡ Wokwi Sim](https://wokwi.com/projects/467253221352231937) · [▶ Video Demo](https://youtu.be/OPhGDCqmpZg)
+<a href="https://github.com/ShahidMihransha/Smart-Energy-Monitoring-Controller"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=white" alt="View Repository" /></a>
+<a href="https://wokwi.com/projects/467253221352231937"><img src="https://img.shields.io/badge/Wokwi_Simulation-0D1117?style=flat-square&logo=arduino&logoColor=white" alt="Wokwi Simulation" /></a>
+<a href="https://youtu.be/OPhGDCqmpZg"><img src="https://img.shields.io/badge/Video_Demo-0D1117?style=flat-square&logo=youtube&logoColor=white" alt="Video Demo" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🚗 IoT 4WD Smart Vehicle + BMS &nbsp; ![Robotics & CV](https://img.shields.io/badge/Robotics-OpenCV_+_ESP32-dc143c?style=flat-square)
+### IoT 4WD Smart Vehicle + BMS
+
+<img src="https://img.shields.io/badge/Robotics-OpenCV_+_ESP32-DC143C?style=flat-square&labelColor=0D1117" alt="Robotics, OpenCV and ESP32" />
+<img src="https://img.shields.io/badge/Domain-Autonomous_Safety-8B0000?style=flat-square&labelColor=0D1117" alt="Domain Autonomous Safety" />
 
 Webcam hand-gesture controlled 4WD skid-steer vehicle over WiFi UDP with edge Battery Management System and priority-based safety overrides.
 
 **Stack:** `Python` · `OpenCV` · `MediaPipe` · `ESP32` · `C++` · `ACS712` · `HC-SR04`  
-**Safety:** `<15 cm` ultrasonic AEB · `>2.5 A` torque limiting (`200→100` PWM) · `1.5 s` failsafe
+**Highlights:** `<15 cm` ultrasonic AEB · `>2.5 A` torque limiting (`200→100` PWM) · `1.5 s` failsafe
 
-[📂 View Repository](https://github.com/ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS)
+<a href="https://github.com/ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=white" alt="View Repository" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ Smart Energy Management System &nbsp; ![Embedded Safety](https://img.shields.io/badge/ESP32-Smart_Breaker-8b0000?style=flat-square)
+### Smart Energy Management System
+
+<img src="https://img.shields.io/badge/ESP32-Smart_Breaker-DC143C?style=flat-square&labelColor=0D1117" alt="ESP32 Smart Breaker" />
+<img src="https://img.shields.io/badge/Domain-Embedded_Safety-8B0000?style=flat-square&labelColor=0D1117" alt="Domain Embedded Safety" />
 
 ESP32 smart circuit breaker sampling load current and mains voltage every `300 ms` with sensor fault detection and overload-guarded manual re-arming.
 
 **Stack:** `ESP32` · `C++` · `ACS712` · `ZMPT101B` · `16×2 I²C LCD` · `5V Relay`  
-**Safety:** Automated overcurrent trip · 5-read wiring-fault check · refuses reset under overload
+**Highlights:** Automated overcurrent trip · 5-read wiring-fault check · refuses reset under overload
 
-[📂 View Repository](https://github.com/ShahidMihransha/Smart_Energy_Management_System)
+<a href="https://github.com/ShahidMihransha/Smart_Energy_Management_System"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=white" alt="View Repository" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧩 ARCANE 2026 Binary Battle &nbsp; ![Event Platform](https://img.shields.io/badge/Competition-Offline_Web-b22222?style=flat-square)
+### ARCANE 2026 Binary Battle
+
+<img src="https://img.shields.io/badge/Competition-Offline_Web-DC143C?style=flat-square&labelColor=0D1117" alt="Competition, Offline Web" />
+<img src="https://img.shields.io/badge/Domain-Event_Platform-8B0000?style=flat-square&labelColor=0D1117" alt="Domain Event Platform" />
 
 Offline-resilient Round 2 quiz-grid web app compiled via Python into a single self-contained HTML bundle with organiser controls and Google Sheets sync.
 
 **Stack:** `Python 3` · `HTML5` · `JavaScript` · `Google Apps Script` · `JSON`  
-**Ops:** Packed SVG clues · per-team option shuffling · `Ctrl+Shift+O` panel · deduplicated sync
+**Highlights:** Packed SVG clues · per-team option shuffling · `Ctrl+Shift+O` panel · deduplicated sync
 
-[📂 View Repository](https://github.com/ShahidMihransha/binary-battle-round2)
+<a href="https://github.com/ShahidMihransha/binary-battle-round2"><img src="https://img.shields.io/badge/View_Repository-0D1117?style=flat-square&logo=github&logoColor=white" alt="View Repository" /></a>
 
 </td>
 </tr>
@@ -169,10 +192,11 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 
 <br>
 
-> **Project Details:** Click any item below to expand architecture notes, protocols, and screenshots.
+> [!NOTE]
+> **Project Details:** Expand any item below for architecture notes, protocols, and screenshots.
 
 <details>
-<summary><b>⚖️ TechVakkil: Hybrid RAG (Ollama + Sarvam AI), 6-Stage Legal ETL & Security Audits</b></summary>
+<summary><b>TechVakkil</b> · Hybrid RAG (Ollama + Sarvam AI), 6-Stage Legal ETL & Security Audits</summary>
 <br>
 
 - **Cross-Platform App (`Flutter` / `Dart`):** Built for Web, Android, and iOS with light/dark theme support, AI Legal Chat, 10-type Document Analyzer, Law Library, private Document Vault, Advocate Directory, and Supabase Realtime lawyer messaging.
@@ -183,7 +207,7 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>🚘 Car Automation: Let Us Support India Pvt Ltd (Team Lead, 6-Person Team)</b></summary>
+<summary><b>Car Automation</b> · Let Us Support India Pvt Ltd (Team Lead, 6-Person Team)</summary>
 <br>
 
 - **Repository:** [`IoT-Internship-CarAutomation-LUS/Car-Automation`](https://github.com/IoT-Internship-CarAutomation-LUS/Car-Automation)
@@ -194,7 +218,7 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>🎛️ Smart Energy Monitoring Controller: Bare-Metal STM32 + Web HMI (🖼️ Screenshots)</b></summary>
+<summary><b>Smart Energy Monitoring Controller</b> · Bare-Metal STM32 + Web HMI (with Screenshots)</summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/Smart-Energy-Monitoring-Controller`](https://github.com/ShahidMihransha/Smart-Energy-Monitoring-Controller) · [Wokwi Simulation](https://wokwi.com/projects/467253221352231937) · [Video Demo](https://youtu.be/OPhGDCqmpZg)
@@ -217,7 +241,7 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>🚗 IoT 4WD Smart Vehicle: Gesture UDP Link & 3-Tier Autonomous Safety</b></summary>
+<summary><b>IoT 4WD Smart Vehicle</b> · Gesture UDP Link & 3-Tier Autonomous Safety</summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS`](https://github.com/ShahidMihransha/IoT-4WD-Smart-Vehicle-BMS)
@@ -230,7 +254,7 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>⚡ Smart Energy Management System: ESP32 Smart Circuit Breaker</b></summary>
+<summary><b>Smart Energy Management System</b> · ESP32 Smart Circuit Breaker</summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/Smart_Energy_Management_System`](https://github.com/ShahidMihransha/Smart_Energy_Management_System)
@@ -240,7 +264,7 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 </details>
 
 <details>
-<summary><b>🧩 ARCANE 2026 Binary Battle: Offline-First Quiz Grid & Sheets Sync</b></summary>
+<summary><b>ARCANE 2026 Binary Battle</b> · Offline-First Quiz Grid & Sheets Sync</summary>
 <br>
 
 - **Repository:** [`ShahidMihransha/binary-battle-round2`](https://github.com/ShahidMihransha/binary-battle-round2)
@@ -249,11 +273,13 @@ Offline-resilient Round 2 quiz-grid web app compiled via Python into a single se
 
 </details>
 
----
+<br>
 
-## Interactive Architectures
+<a name="interactive-architectures"></a>
+<p><img src="./assets/sections/interactive-architectures.svg" width="100%" alt="03 · Interactive Architectures" /></p>
 
-> *Hover over either diagram and use GitHub's toolbar (top-right) to zoom, pan, or reset the view.*
+> [!TIP]
+> Hover over either diagram and use GitHub's toolbar (top-right) to zoom, pan, or reset the view.
 
 **1. TechVakkil: Privacy-First Hybrid Legal RAG Pipeline (Ollama + Sarvam AI)**
 
@@ -273,7 +299,9 @@ flowchart TD
     RR -->|"Top-K Validated"| LLM
     LLM -->|"Citation Validator + Disclaimer"| U
 
+    classDef base fill:#0d1117,stroke:#8b0000,color:#ffffff
     classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
+    class U,SB,API,RAG base
     class LLM,RR accent
 ```
 
@@ -288,16 +316,19 @@ flowchart LR
     PI -->|"Backup"| CSV["Session CSV Logger"]
     BE -->|"JSON Stream"| UI["Live Telemetry Dashboard"]
 
+    classDef base fill:#0d1117,stroke:#8b0000,color:#ffffff
     classDef accent fill:#8b0000,stroke:#dc143c,color:#ffffff
+    class OBD,GPS,CAN,CSV,UI base
     class PI,BE accent
 ```
 
----
+<br>
 
-## Tech Stack
+<a name="tech-stack"></a>
+<p><img src="./assets/sections/tech-stack.svg" width="100%" alt="04 · Tech Stack" /></p>
 
 | Area | Experience & Proof |
-|---|---|
+|:--|:--|
 | **Hybrid AI & RAG** | Hybrid inference via **Ollama (`qwen3:8b`)** and **Sarvam AI**, **LlamaIndex + ChromaDB** section-aware chunking, `BAAI/bge-small-en-v1.5` embeddings, **Cross-Encoder (`ms-marco-MiniLM-L-6-v2`)** reranking, hybrid BM25+RRF retrieval, citation validation, offline evaluation |
 | **Privacy & Security** | Dual-side PII scrubbing before AI calls (Aadhaar, PAN, phone, email), on-device **Google ML Kit OCR**, **Supabase RLS**, multi-wave security audits, Bar Council Rule 36 guardrails |
 | **Embedded & Automotive** | Bare-metal register-level **STM32F103C8** C (no HAL/CMSIS), **ESP32** WiFi/UDP/REST firmware & servo kill-switch PoC, **Raspberry Pi 4** Bluetooth **ELM327 OBD-II** + **NEO-6M GPS**, **CAN bus (`MCP2515`/`TJA1050`)**, CRC-8 binary framing, hardware-interrupt AEB & torque limiting |
@@ -306,52 +337,52 @@ flowchart LR
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,js,html,css,java&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,js,html,css,java&theme=dark&perline=8" alt="Languages" />
+  <br><sub><b>LANGUAGES</b> &nbsp;·&nbsp; Python · Dart · C++ · C · JavaScript · HTML5 · CSS3 · Java</sub>
 </p>
-<p align="center"><sub><b>Languages:</b> Python · Dart · C++ · C · JavaScript · HTML5 · CSS3 · Java</sub></p>
 <br>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,fastapi,supabase,firebase,postgres,sqlite&theme=dark" alt="Frameworks and Databases" />
+  <br><sub><b>FRAMEWORKS & DATA</b> &nbsp;·&nbsp; Flutter · FastAPI · Supabase · Firebase · PostgreSQL · SQLite</sub>
 </p>
-<p align="center"><sub><b>Frameworks & Data:</b> Flutter · FastAPI · Supabase · Firebase · PostgreSQL · SQLite</sub></p>
 <br>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,git,github,githubactions,vscode&theme=dark" alt="Hardware and DevOps" />
+  <br><sub><b>HARDWARE, OS & DEVOPS</b> &nbsp;·&nbsp; Arduino/ESP32 · Raspberry Pi · Linux · Git · GitHub · GitHub Actions · VS Code</sub>
 </p>
-<p align="center"><sub><b>Hardware, OS & DevOps:</b> Arduino/ESP32 · Raspberry Pi · Linux · Git · GitHub · GitHub Actions · VS Code</sub></p>
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Qwen3:8b-8b0000?style=flat-square&labelColor=0d1117&logo=ollama&logoColor=ffffff" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Sarvam_AI-Indian_Language_AI-dc143c?style=flat-square&labelColor=0d1117" alt="Sarvam AI" />
-  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-b22222?style=flat-square&labelColor=0d1117" alt="LlamaIndex" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-8b0000?style=flat-square&labelColor=0d1117" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/HuggingFace-Embeddings_%26_Reranker-b22222?style=flat-square&labelColor=0d1117&logo=huggingface&logoColor=FFD21E" alt="HuggingFace" />
-  <img src="https://img.shields.io/badge/STM32-Bare--Metal_C-8b0000?style=flat-square&labelColor=0d1117&logo=stmicroelectronics&logoColor=ffffff" alt="STM32" />
-  <img src="https://img.shields.io/badge/ESP32-WiFi_%2F_ADC_%2F_CAN-dc143c?style=flat-square&labelColor=0d1117&logo=espressif&logoColor=ffffff" alt="ESP32" />
-  <img src="https://img.shields.io/badge/OBD--II_%2F_CAN-Vehicle_Telematics-b22222?style=flat-square&labelColor=0d1117" alt="OBD-II and CAN" />
-  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-8b0000?style=flat-square&labelColor=0d1117&logo=opencv&logoColor=ffffff" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MediaPipe-Gesture_AI-b22222?style=flat-square&labelColor=0d1117&logo=google&logoColor=ffffff" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-Sheets_Automation-8b0000?style=flat-square&labelColor=0d1117&logo=googleappsscript&logoColor=ffffff" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Ollama-Qwen3:8b-8B0000?style=flat-square&labelColor=0D1117&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Sarvam_AI-Indian_Language_AI-DC143C?style=flat-square&labelColor=0D1117" alt="Sarvam AI" />
+  <img src="https://img.shields.io/badge/LlamaIndex-RAG_Pipeline-8B0000?style=flat-square&labelColor=0D1117" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/ChromaDB-Vector_Store-DC143C?style=flat-square&labelColor=0D1117" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/HuggingFace-Embeddings_%26_Reranker-8B0000?style=flat-square&labelColor=0D1117&logo=huggingface&logoColor=white" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/STM32-Bare--Metal_C-DC143C?style=flat-square&labelColor=0D1117&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-WiFi_%2F_ADC_%2F_CAN-8B0000?style=flat-square&labelColor=0D1117&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/OBD--II_%2F_CAN-Vehicle_Telematics-DC143C?style=flat-square&labelColor=0D1117" alt="OBD-II and CAN" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-8B0000?style=flat-square&labelColor=0D1117&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MediaPipe-Gesture_AI-DC143C?style=flat-square&labelColor=0D1117&logo=google&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-Sheets_Automation-8B0000?style=flat-square&labelColor=0D1117&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
 </p>
 
----
+<br>
 
-## Certifications
+<a name="certifications"></a>
+<p><img src="./assets/sections/certifications.svg" width="100%" alt="05 · Certifications" /></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS_IoT_SiteWise-2026-dc143c?style=for-the-badge&labelColor=0d1117" alt="AWS IoT SiteWise" />
-  <img src="https://img.shields.io/badge/HackerRank_SQL_Advanced-Certified-b22222?style=for-the-badge&labelColor=0d1117&logo=hackerrank&logoColor=00EA64" alt="HackerRank SQL Advanced" />
-  <img src="https://img.shields.io/badge/IIT_Bombay_Python-95%25-8b0000?style=for-the-badge&labelColor=0d1117&logo=python&logoColor=FFD43B" alt="IIT Bombay Python" />
-  <img src="https://img.shields.io/badge/IIT_Bombay_Advanced_C++-85%25-b22222?style=for-the-badge&labelColor=0d1117&logo=cplusplus&logoColor=659AD2" alt="IIT Bombay Advanced C++" />
-  <img src="https://img.shields.io/badge/IIT_Bombay_Linux-Certified-8b0000?style=for-the-badge&labelColor=0d1117&logo=linux&logoColor=FCC624" alt="IIT Bombay Linux" />
+  <img src="https://img.shields.io/badge/AWS_IoT_SiteWise-Coursera_Course_2026-DC143C?style=for-the-badge&labelColor=0D1117&logo=coursera&logoColor=white" alt="AWS IoT SiteWise, Coursera course 2026" />
+  <img src="https://img.shields.io/badge/HackerRank_SQL_Advanced-Certified-8B0000?style=for-the-badge&labelColor=0D1117&logo=hackerrank&logoColor=white" alt="HackerRank SQL Advanced" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Python-95%25-DC143C?style=for-the-badge&labelColor=0D1117&logo=python&logoColor=white" alt="IIT Bombay Python" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Advanced_C++-85%25-8B0000?style=for-the-badge&labelColor=0D1117&logo=cplusplus&logoColor=white" alt="IIT Bombay Advanced C++" />
+  <img src="https://img.shields.io/badge/IIT_Bombay_Linux-Certified-DC143C?style=for-the-badge&labelColor=0D1117&logo=linux&logoColor=white" alt="IIT Bombay Linux" />
 </p>
 
----
+<br>
 
-## GitHub Analytics
+<a name="github-analytics"></a>
+<p><img src="./assets/sections/github-analytics.svg" width="100%" alt="06 · GitHub Analytics" /></p>
 
 <p align="center">
   <picture>
@@ -374,21 +405,24 @@ flowchart LR
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=default&hide_border=true&background=FFFFFF&ring=DC143C&fire=FF4C4C&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=57606A&sideLabels=57606A&dates=6B7280" />
-    <img src="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" width="100%" alt="GitHub Streak Stats" />
+    <img src="https://streak-stats.demolab.com/?user=ShahidMihransha&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=FF4C4C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=6B7280" width="100%" alt="GitHub Streak Stats (live total contributions and streaks)" />
   </picture>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Peak_Day-65_Contributions_(Dec_5,_2026)-dc143c?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0000" alt="Peak Day 65 Contributions on December 5, 2026" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Total_Contributions-1,191-8b0000?style=for-the-badge&logo=git&logoColor=white&labelColor=1a0000" alt="Total Contributions 1,191" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ShahidMihransha&bg_color=0D1117&color=C9D1D9&title_color=FFFFFF&line=DC143C&point=FF4C4C&area=true&area_color=DC143C&hide_border=true&radius=8&custom_title=Contribution%20Activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ShahidMihransha&bg_color=FFFFFF&color=57606A&title_color=1F2328&line=DC143C&point=8B0000&area=true&area_color=DC143C&hide_border=true&radius=8&custom_title=Contribution%20Activity" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShahidMihransha&bg_color=0D1117&color=C9D1D9&title_color=FFFFFF&line=DC143C&point=FF4C4C&area=true&area_color=DC143C&hide_border=true&radius=8&custom_title=Contribution%20Activity" width="100%" alt="Live Contribution Activity Graph" />
+  </picture>
 </p>
 
----
+<br>
 
-## Current Focus
+<a name="current-focus"></a>
+<p><img src="./assets/sections/current-focus.svg" width="100%" alt="07 · Current Focus" /></p>
 
 ```yaml
 Building:
@@ -406,7 +440,7 @@ Open_To:
 ```
 
 <p align="center">
-  <a href="#top"><sub>▲ Back to top</sub></a>
+  <a href="#top"><img src="https://img.shields.io/badge/%E2%96%B2_Back_to_top-0D1117?style=flat-square" alt="Back to top" /></a>
 </p>
 
 <p align="center">
